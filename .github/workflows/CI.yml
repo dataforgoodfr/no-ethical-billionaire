@@ -22,9 +22,26 @@ jobs:
       working-directory: backend
 
   frontend:
-    uses: dataforgoodfr/d4g-ci/.github/workflows/ci-node.yml@1d65bf6f696c4fd1f05b0a065c8828a025e7f602 # v0.1.0
     with:
       working-directory: frontend
+    runs-on: ubuntu-latest
+
+    strategy:
+      matrix:
+        node-version: [18.x, 20.x, 22.x]
+        # See supported Node.js release schedule at https://nodejs.org/en/about/releases/
+
+    steps:
+      - uses: actions/checkout@v4
+      - name: Use Node.js ${{ matrix.node-version }}
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+          cache: 'npm'
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run build --if-present
+      - run: npm test -- --coverage
 
   docker:
     uses: dataforgoodfr/d4g-ci/.github/workflows/ci-docker.yml@1d65bf6f696c4fd1f05b0a065c8828a025e7f602 # v0.1.0
