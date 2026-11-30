@@ -79,6 +79,14 @@ cd frontend
 npm run dev
 ```
 
+- Avant de pousser : Une fois votre code frontend finalisé, exécuter la commande suivante depuis le dossier racine du projet:
+
+```bash
+./devops/frontend/validate.sh
+```
+
+Cette commande vérifie que votre code sera fonctionnel dans l'environnement de production et donc ne cassera pas ce qui marche déjà côté frontend en production.
+
 # Bonnes pratiques
 
 - Pour tout développement, créez votre branche à partir de la dernière mise à jour de la branche main,
