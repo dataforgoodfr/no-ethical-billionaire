@@ -17,9 +17,30 @@ jobs:
     uses: dataforgoodfr/d4g-ci/.github/workflows/ci-pre-commit.yml@1d65bf6f696c4fd1f05b0a065c8828a025e7f602 # v0.1.0
 
   backend:
-    uses: dataforgoodfr/d4g-ci/.github/workflows/ci-python.yml@1d65bf6f696c4fd1f05b0a065c8828a025e7f602 # v0.1.0
-    with:
-      working-directory: backend
+    # uses: dataforgoodfr/d4g-ci/.github/workflows/ci-python.yml@1d65bf6f696c4fd1f05b0a065c8828a025e7f602 # v0.1.0
+    # with:
+      # working-directory: backend
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        with:
+          working-directory: ${{ inputs.working-directory }}
+          activate-environment: true
+          enable-cache: true
+
+      - run: tox -e lint
+      - run: uv sync --locked
+      - run: ruff check .
+      - run: ruff format --check .
+      - run: pytest
 
   frontend:
     runs-on: ubuntu-latest
