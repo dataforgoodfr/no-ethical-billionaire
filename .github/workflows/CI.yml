@@ -1,0 +1,62 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  pre-commit:
+    uses: dataforgoodfr/d4g-ci/.github/workflows/ci-pre-commit.yml@1d65bf6f696c4fd1f05b0a065c8828a025e7f602 # v0.1.0
+
+  backend:
+    uses: dataforgoodfr/d4g-ci/.github/workflows/ci-python.yml@1d65bf6f696c4fd1f05b0a065c8828a025e7f602 # v0.1.0
+    with:
+      working-directory: backend
+
+  frontend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: frontend
+
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          # node-version-file: ${{ inputs.working-directory }}/package.json
+          node-version-file: frontend/package.json
+          cache: npm
+          # cache-dependency-path: ${{ inputs.working-directory }}/package-lock.json
+          cache-dependency-path: frontend/package-lock.json
+
+      - run: npm ci
+      #- run: npm run lint --if-present
+      #- run: npm run typecheck --if-present
+      - run: npm run build --if-present
+      #- run: npm test -- --coverage
+
+  # docker:
+    # uses: dataforgoodfr/d4g-ci/.github/workflows/ci-docker.yml@1d65bf6f696c4fd1f05b0a065c8828a025e7f602 # v0.1.0
+    # with:
+      # healthcheck-path: /api/health
+      # context: devops
+
+  # deploy:
+    # needs: [pre-commit, backend, frontend, docker]
+    # if: github.event_name == 'push' && vars.DEPLOY == 'true'
+    # uses: dataforgoodfr/d4g-ci/.github/workflows/cd-clever-cloud.yml@1d65bf6f696c4fd1f05b0a065c8828a025e7f602 # v0.1.0
+    # with:
+      # environment: prod
+    # secrets: inherit
