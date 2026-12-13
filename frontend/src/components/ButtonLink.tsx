@@ -5,7 +5,8 @@ type ButtonLinkVariant = 'primary' | 'secondary'
 
 const VARIANT_CLASSES: Record<ButtonLinkVariant, string> = {
   primary: 'border-black bg-white text-black hover:bg-gray-100',
-  secondary: 'border-red-600 bg-red-600 text-white hover:border-red-700 hover:bg-red-700',
+  // TODO: white on accent-pink is 3.65:1, below the 4.5:1 WCAG AA needs for this label
+  secondary: 'border-accent-pink bg-accent-pink text-white hover:brightness-90',
 }
 
 interface ButtonLinkProps {

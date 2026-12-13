@@ -13,7 +13,8 @@ export function Header() {
         <img src="/logo-neb.png" alt="No Ethical Billionaire" width={214} height={78} />
       </Link>
       <nav aria-label="Menu principal">
-        <ul className="flex flex-wrap justify-center gap-x-4">
+        {/* role="list" keeps list semantics in Safari/VoiceOver, which drops them with list-style: none */}
+        <ul role="list" className="flex flex-wrap justify-center gap-x-4">
           {NAV_ITEMS.map(({ to, label }) => (
             <li key={to}>
               <NavLink
