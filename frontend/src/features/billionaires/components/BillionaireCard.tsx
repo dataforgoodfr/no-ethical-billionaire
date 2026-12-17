@@ -1,4 +1,5 @@
 import { Link } from 'react-router'
+import { ChevronRightIcon } from '../../../components/icons/ChevronRightIcon'
 import { formatWealth } from '../../../utils/formatWealth'
 import { PLACEHOLDER_PORTRAIT } from '../../../utils/placeholderPortrait'
 import type { Billionaire } from '../types'
@@ -34,22 +35,8 @@ export function BillionaireCard({ billionaire }: BillionaireCardProps) {
           <h2 className="text-sm leading-tight font-semibold text-gray-900">{name}</h2>
           <p className="text-xs leading-none text-gray-900">{formatWealth(wealth)}</p>
         </div>
-        <ChevronIcon />
+        <ChevronRightIcon className="text-muted" />
       </Link>
     </li>
-  )
-}
-
-function ChevronIcon() {
-  return (
-    <svg
-      aria-hidden="true"
-      viewBox="0 0 24 24"
-      width={24}
-      height={24}
-      className="size-6 shrink-0 fill-none stroke-muted stroke-2"
-    >
-      <path d="m9 6 6 6-6 6" strokeLinecap="round" strokeLinejoin="round" />
-    </svg>
   )
 }

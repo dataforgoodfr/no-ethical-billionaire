@@ -6,6 +6,7 @@
   --color-accent-pink: #ff2d55;
   --color-page: #f8f8f8;
   --color-muted: #49454f;
+  --color-card-peach: #ffe6e6;
   --text-2xs: 0.625rem;
   --text-2xs--line-height: calc(1 / 0.625);
 }
@@ -13,5 +14,11 @@
 @layer base {
   body {
     background-color: var(--color-page);
+  }
+
+  /* Tailwind v4 dropped the pointer cursor on buttons */
+  button:not(:disabled),
+  [role='button']:not(:disabled) {
+    cursor: pointer;
   }
 }

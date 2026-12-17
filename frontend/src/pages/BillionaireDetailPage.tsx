@@ -1,5 +1,7 @@
 import { Link, useParams } from 'react-router'
+import { ArrowLeftIcon } from '../components/icons/ArrowLeftIcon'
 import { PageHeading } from '../components/PageHeading'
+import { BillionaireDetail } from '../features/billionaires/components/BillionaireDetail'
 import { BILLIONAIRES } from '../features/billionaires/mockBillionaires'
 
 export default function BillionaireDetailPage() {
@@ -12,19 +14,11 @@ export default function BillionaireDetailPage() {
         to="/fortunes"
         className="mb-4 inline-flex min-h-11 items-center gap-2 pr-2 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gray-900"
       >
-        <svg
-          aria-hidden="true"
-          viewBox="0 0 24 24"
-          width={24}
-          height={24}
-          className="size-6 fill-none stroke-current stroke-2"
-        >
-          <path d="M19 12H5m6-6-6 6 6 6" strokeLinecap="round" strokeLinejoin="round" />
-        </svg>
-        Retour au classement
+        <ArrowLeftIcon />
+        Retour
       </Link>
       {billionaire ? (
-        <PageHeading>{billionaire.name}</PageHeading>
+        <BillionaireDetail billionaire={billionaire} />
       ) : (
         <>
           <PageHeading>Milliardaire introuvable</PageHeading>

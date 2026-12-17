@@ -4,349 +4,1509 @@
     "rank": 3,
     "name": "Artémis Prevost",
     "wealthCategory": "Santé",
-    "wealth": 31.23377
+    "wealth": 31.23377,
+    "birthDate": "1947-05-12",
+    "company": [
+      {
+        "name": "Guillot et Muller",
+        "revenues": 8951000000,
+        "sharePercentage": 26.2,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Fleury et Legrand",
+        "revenues": 13238000000,
+        "sharePercentage": 94.2,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Rodriguez et Laurent",
+        "revenues": 6145000000,
+        "sharePercentage": 11.2,
+        "sourceLink": "#"
+      },
+      {
+        "name": "David SA",
+        "revenues": 7629000000,
+        "sharePercentage": 39.5,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Lemoine SCOP",
+        "revenues": 6263000000,
+        "sharePercentage": 7,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Artémis Prevost figure au 3e rang des fortunes françaises, avec un patrimoine principalement issu du secteur santé. Son groupe contrôle notamment Guillot et Muller, Fleury et Legrand, Rodriguez et Laurent, David SA et Lemoine SCOP. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 636,
     "rank": 25,
     "name": "Valentin Guyot",
     "wealthCategory": "Distribution",
-    "wealth": 2.8772
+    "wealth": 2.8772,
+    "birthDate": "1971-03-08",
+    "company": [
+      {
+        "name": "Riviere et Rousseau",
+        "revenues": 2014000000,
+        "sharePercentage": 95.3,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Dumas et Girard",
+        "revenues": 19167000000,
+        "sharePercentage": 86.5,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Richard et Fournier",
+        "revenues": 7138000000,
+        "sharePercentage": 9.8,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Bonnet SARL",
+        "revenues": 9633000000,
+        "sharePercentage": 6.9,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Valentin Guyot figure au 25e rang des fortunes françaises, avec un patrimoine principalement issu du secteur distribution. Son groupe contrôle notamment Riviere et Rousseau, Dumas et Girard, Richard et Fournier et Bonnet SARL. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 2,
     "rank": 39,
     "name": "Angélique Legrand",
     "wealthCategory": "Luxe",
-    "wealth": 1.64495
+    "wealth": 1.64495,
+    "birthDate": "1955-02-22",
+    "company": [
+      {
+        "name": "Bernard et Lecomte",
+        "revenues": 2218000000,
+        "sharePercentage": 61.7,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Faure et Philippe",
+        "revenues": 7266000000,
+        "sharePercentage": 65.1,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Deschamps SA",
+        "revenues": 11653000000,
+        "sharePercentage": 11.5,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Leclerc et Colin",
+        "revenues": 13582000000,
+        "sharePercentage": 68.5,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Angélique Legrand figure au 39e rang des fortunes françaises, avec un patrimoine principalement issu du secteur luxe. Son groupe contrôle notamment Bernard et Lecomte, Faure et Philippe, Deschamps SA et Leclerc et Colin. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 919,
     "rank": 37,
     "name": "Job Rolland",
     "wealthCategory": "Mode",
-    "wealth": 1.85943
+    "wealth": 1.85943,
+    "birthDate": "1942-02-03",
+    "company": [
+      {
+        "name": "Pons SA",
+        "revenues": 17844000000,
+        "sharePercentage": 73.8,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Lefebvre SA",
+        "revenues": 12224000000,
+        "sharePercentage": 67.6,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Duval SNC",
+        "revenues": 17488000000,
+        "sharePercentage": 6.3,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Clement EI",
+        "revenues": 16087000000,
+        "sharePercentage": 25.4,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Job Rolland figure au 37e rang des fortunes françaises, avec un patrimoine principalement issu du secteur mode. Son groupe contrôle notamment Pons SA, Lefebvre SA, Duval SNC et Clement EI. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 548,
     "rank": 27,
     "name": "Valère Schmitt",
     "wealthCategory": "Télécoms",
-    "wealth": 2.4928
+    "wealth": 2.4928,
+    "birthDate": "1938-09-20",
+    "company": [
+      {
+        "name": "Benoit SA",
+        "revenues": 4361000000,
+        "sharePercentage": 81.1,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Barbier GIE",
+        "revenues": 15350000000,
+        "sharePercentage": 38.4,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Guerin SCA",
+        "revenues": 5232000000,
+        "sharePercentage": 61.2,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Valère Schmitt figure au 27e rang des fortunes françaises, avec un patrimoine principalement issu du secteur télécoms. Son groupe contrôle notamment Benoit SA, Barbier GIE et Guerin SCA. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 269,
     "rank": 9,
     "name": "Rachid Martinez",
     "wealthCategory": "Mode",
-    "wealth": 9.66307
+    "wealth": 9.66307,
+    "birthDate": "1980-04-01",
+    "company": [
+      {
+        "name": "Muller SEM",
+        "revenues": 18313000000,
+        "sharePercentage": 51.8,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Rachid Martinez figure au 9e rang des fortunes françaises, avec un patrimoine principalement issu du secteur mode. Son groupe contrôle notamment Muller SEM. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 459,
     "rank": 14,
     "name": "Mlle Aloïse David",
     "wealthCategory": "Médias",
-    "wealth": 5.82163
+    "wealth": 5.82163,
+    "birthDate": "1942-03-28",
+    "company": [
+      {
+        "name": "Gaillard SCA",
+        "revenues": 19643000000,
+        "sharePercentage": 57.7,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Mlle Aloïse David figure au 14e rang des fortunes françaises, avec un patrimoine principalement issu du secteur médias. Son groupe contrôle notamment Gaillard SCA. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 771,
     "rank": 6,
     "name": "Clovis Bernard",
     "wealthCategory": "Immobilier",
-    "wealth": 16.07858
+    "wealth": 16.07858,
+    "birthDate": "1945-09-08",
+    "company": [
+      {
+        "name": "Adam SNC",
+        "revenues": 17773000000,
+        "sharePercentage": 82.3,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Noel SA",
+        "revenues": 13831000000,
+        "sharePercentage": 59.7,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Fleury et Lacroix",
+        "revenues": 7316000000,
+        "sharePercentage": 94.7,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Lemaire et Vincent",
+        "revenues": 8525000000,
+        "sharePercentage": 54.2,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Remy GIE",
+        "revenues": 15494000000,
+        "sharePercentage": 67.4,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Clovis Bernard figure au 6e rang des fortunes françaises, avec un patrimoine principalement issu du secteur immobilier. Son groupe contrôle notamment Adam SNC, Noel SA, Fleury et Lacroix, Lemaire et Vincent et Remy GIE. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 304,
     "rank": 31,
     "name": "Adam Lucas",
     "wealthCategory": "Cosmétiques",
-    "wealth": 2.32089
+    "wealth": 2.32089,
+    "birthDate": "1957-10-27",
+    "company": [
+      {
+        "name": "Charles EURL",
+        "revenues": 9315000000,
+        "sharePercentage": 26.9,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Perrot et Nguyen",
+        "revenues": 14126000000,
+        "sharePercentage": 13.8,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Leroy GIE",
+        "revenues": 14375000000,
+        "sharePercentage": 96.8,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Dufour SCOP",
+        "revenues": 2394000000,
+        "sharePercentage": 41.1,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Adam Lucas figure au 31e rang des fortunes françaises, avec un patrimoine principalement issu du secteur cosmétiques. Son groupe contrôle notamment Charles EURL, Perrot et Nguyen, Leroy GIE et Dufour SCOP. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 932,
     "rank": 46,
     "name": "M Noël Poirier",
     "wealthCategory": "Industrie",
-    "wealth": 1.40396
+    "wealth": 1.40396,
+    "birthDate": "1961-10-07",
+    "company": [
+      {
+        "name": "Philippe et Gerard",
+        "revenues": 1078000000,
+        "sharePercentage": 27.4,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Da silva et Garcia",
+        "revenues": 2012000000,
+        "sharePercentage": 7.2,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Dumont SASU",
+        "revenues": 1197000000,
+        "sharePercentage": 43.9,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "M Noël Poirier figure au 46e rang des fortunes françaises, avec un patrimoine principalement issu du secteur industrie. Son groupe contrôle notamment Philippe et Gerard, Da silva et Garcia et Dumont SASU. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 421,
     "rank": 41,
     "name": "Philémon Aubry",
     "wealthCategory": "Industrie",
-    "wealth": 1.57295
+    "wealth": 1.57295,
+    "birthDate": "1983-05-10",
+    "company": [
+      {
+        "name": "Gautier SCS",
+        "revenues": 1566000000,
+        "sharePercentage": 67.1,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Girard SCS",
+        "revenues": 1557000000,
+        "sharePercentage": 96.3,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Moreau et Garcia",
+        "revenues": 10058000000,
+        "sharePercentage": 27,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Vidal et Martin",
+        "revenues": 5481000000,
+        "sharePercentage": 56.5,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Philémon Aubry figure au 41e rang des fortunes françaises, avec un patrimoine principalement issu du secteur industrie. Son groupe contrôle notamment Gautier SCS, Girard SCS, Moreau et Garcia et Vidal et Martin. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 98,
     "rank": 12,
     "name": "Prof Eudoxie Remy",
     "wealthCategory": "Luxe",
-    "wealth": 6.51299
+    "wealth": 6.51299,
+    "birthDate": "1984-04-21",
+    "company": [
+      {
+        "name": "Leclerc et Leroux",
+        "revenues": 8394000000,
+        "sharePercentage": 78.9,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Dumas et Bernard",
+        "revenues": 5710000000,
+        "sharePercentage": 61.8,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Olivier et Robert",
+        "revenues": 17325000000,
+        "sharePercentage": 89.7,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Prof Eudoxie Remy figure au 12e rang des fortunes françaises, avec un patrimoine principalement issu du secteur luxe. Son groupe contrôle notamment Leclerc et Leroux, Dumas et Bernard et Olivier et Robert. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 128,
     "rank": 30,
     "name": "Priscille Barre",
     "wealthCategory": "Cosmétiques",
-    "wealth": 2.36825
+    "wealth": 2.36825,
+    "birthDate": "1975-03-20",
+    "company": [
+      {
+        "name": "Pierre et Dupuis",
+        "revenues": 12842000000,
+        "sharePercentage": 54.7,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Martinez et Fernandez",
+        "revenues": 2897000000,
+        "sharePercentage": 44.7,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Vasseur GIE",
+        "revenues": 246000000,
+        "sharePercentage": 36.4,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Charpentier et Henry",
+        "revenues": 9978000000,
+        "sharePercentage": 25.1,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Roussel et Mathieu",
+        "revenues": 5885000000,
+        "sharePercentage": 75.8,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Priscille Barre figure au 30e rang des fortunes françaises, avec un patrimoine principalement issu du secteur cosmétiques. Son groupe contrôle notamment Pierre et Dupuis, Martinez et Fernandez, Vasseur GIE, Charpentier et Henry et Roussel et Mathieu. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 72,
     "rank": 40,
     "name": "Venceslas Leclerc",
     "wealthCategory": "Distribution",
-    "wealth": 1.60505
+    "wealth": 1.60505,
+    "birthDate": "1985-11-25",
+    "company": [
+      {
+        "name": "Paul et Dupont",
+        "revenues": 1113000000,
+        "sharePercentage": 68.8,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Laine et Duval",
+        "revenues": 6618000000,
+        "sharePercentage": 78.6,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Bonnet et Schmitt",
+        "revenues": 11195000000,
+        "sharePercentage": 16.3,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Arnaud et Petit",
+        "revenues": 6213000000,
+        "sharePercentage": 5.3,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Barre SARL",
+        "revenues": 19181000000,
+        "sharePercentage": 7.4,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Venceslas Leclerc figure au 40e rang des fortunes françaises, avec un patrimoine principalement issu du secteur distribution. Son groupe contrôle notamment Paul et Dupont, Laine et Duval, Bonnet et Schmitt, Arnaud et Petit et Barre SARL. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 880,
     "rank": 44,
     "name": "Mme Francia Brunet",
     "wealthCategory": "Cosmétiques",
-    "wealth": 1.46185
+    "wealth": 1.46185,
+    "birthDate": "1950-03-21",
+    "company": [
+      {
+        "name": "Philippe et Fontaine",
+        "revenues": 2129000000,
+        "sharePercentage": 58.6,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Baron et Simon",
+        "revenues": 10135000000,
+        "sharePercentage": 94.1,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Blanchard EURL",
+        "revenues": 4191000000,
+        "sharePercentage": 51.5,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Leclerc SA",
+        "revenues": 9030000000,
+        "sharePercentage": 81.9,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Renault et Joly",
+        "revenues": 2352000000,
+        "sharePercentage": 15.4,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Mme Francia Brunet figure au 44e rang des fortunes françaises, avec un patrimoine principalement issu du secteur cosmétiques. Son groupe contrôle notamment Philippe et Fontaine, Baron et Simon, Blanchard EURL, Leclerc SA et Renault et Joly. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 920,
     "rank": 28,
     "name": "Annabelle Fleury",
     "wealthCategory": "Distribution",
-    "wealth": 2.44294
+    "wealth": 2.44294,
+    "birthDate": "1976-11-13",
+    "company": [
+      {
+        "name": "Clement et Simon",
+        "revenues": 13050000000,
+        "sharePercentage": 39.3,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Vincent SEM",
+        "revenues": 13115000000,
+        "sharePercentage": 33.9,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Picard et Prevost",
+        "revenues": 10798000000,
+        "sharePercentage": 83.9,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Richard et Vasseur",
+        "revenues": 19160000000,
+        "sharePercentage": 31.7,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Annabelle Fleury figure au 28e rang des fortunes françaises, avec un patrimoine principalement issu du secteur distribution. Son groupe contrôle notamment Clement et Simon, Vincent SEM, Picard et Prevost et Richard et Vasseur. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 888,
     "rank": 20,
     "name": "Constantin Schneider",
     "wealthCategory": "Télécoms",
-    "wealth": 3.90264
+    "wealth": 3.90264,
+    "birthDate": "1947-10-26",
+    "company": [
+      {
+        "name": "Charpentier et Robin",
+        "revenues": 16759000000,
+        "sharePercentage": 40,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Mathieu et Lucas",
+        "revenues": 6791000000,
+        "sharePercentage": 77.3,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Meunier SARL",
+        "revenues": 2118000000,
+        "sharePercentage": 87.7,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Mercier SCS",
+        "revenues": 6814000000,
+        "sharePercentage": 32,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Nicolas GIE",
+        "revenues": 1903000000,
+        "sharePercentage": 31.9,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Constantin Schneider figure au 20e rang des fortunes françaises, avec un patrimoine principalement issu du secteur télécoms. Son groupe contrôle notamment Charpentier et Robin, Mathieu et Lucas, Meunier SARL, Mercier SCS et Nicolas GIE. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 220,
     "rank": 26,
     "name": "Lucie Louis",
     "wealthCategory": "Cosmétiques",
-    "wealth": 2.73594
+    "wealth": 2.73594,
+    "birthDate": "1946-05-15",
+    "company": [
+      {
+        "name": "Garcia SCS",
+        "revenues": 18988000000,
+        "sharePercentage": 29.5,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Pons SA",
+        "revenues": 11614000000,
+        "sharePercentage": 69.4,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Lucie Louis figure au 26e rang des fortunes françaises, avec un patrimoine principalement issu du secteur cosmétiques. Son groupe contrôle notamment Garcia SCS et Pons SA. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 615,
     "rank": 50,
     "name": "Clotilde Caron",
     "wealthCategory": "Mode",
-    "wealth": 1.22145
+    "wealth": 1.22145,
+    "birthDate": "1976-10-03",
+    "company": [
+      {
+        "name": "Leroy GIE",
+        "revenues": 3214000000,
+        "sharePercentage": 85.6,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Girard EI",
+        "revenues": 10809000000,
+        "sharePercentage": 82.2,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Aubert et Perrin",
+        "revenues": 13294000000,
+        "sharePercentage": 51.4,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Clotilde Caron figure au 50e rang des fortunes françaises, avec un patrimoine principalement issu du secteur mode. Son groupe contrôle notamment Leroy GIE, Girard EI et Aubert et Perrin. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 444,
     "rank": 8,
     "name": "Valérie Marty",
     "wealthCategory": "Industrie",
-    "wealth": 11.37097
+    "wealth": 11.37097,
+    "birthDate": "1949-06-27",
+    "company": [
+      {
+        "name": "Perrin et Le gall",
+        "revenues": 11483000000,
+        "sharePercentage": 25.6,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Mathieu et Cousin",
+        "revenues": 1425000000,
+        "sharePercentage": 23.2,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Fournier SEM",
+        "revenues": 4888000000,
+        "sharePercentage": 38.9,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Brun et Petit",
+        "revenues": 9096000000,
+        "sharePercentage": 53.8,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Dupont et Adam",
+        "revenues": 14327000000,
+        "sharePercentage": 98.5,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Valérie Marty figure au 8e rang des fortunes françaises, avec un patrimoine principalement issu du secteur industrie. Son groupe contrôle notamment Perrin et Le gall, Mathieu et Cousin, Fournier SEM, Brun et Petit et Dupont et Adam. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 516,
     "rank": 36,
     "name": "Pécine Lambert",
     "wealthCategory": "Télécoms",
-    "wealth": 1.89738
+    "wealth": 1.89738,
+    "birthDate": "1943-06-06",
+    "company": [
+      {
+        "name": "Carpentier SEM",
+        "revenues": 4077000000,
+        "sharePercentage": 53.4,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Julien et David",
+        "revenues": 4620000000,
+        "sharePercentage": 79.2,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Dubois EI",
+        "revenues": 18104000000,
+        "sharePercentage": 47,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Adam et Gaillard",
+        "revenues": 2117000000,
+        "sharePercentage": 68.4,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Pécine Lambert figure au 36e rang des fortunes françaises, avec un patrimoine principalement issu du secteur télécoms. Son groupe contrôle notamment Carpentier SEM, Julien et David, Dubois EI et Adam et Gaillard. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 363,
     "rank": 47,
     "name": "Falba Giraud",
     "wealthCategory": "Médias",
-    "wealth": 1.3181
+    "wealth": 1.3181,
+    "birthDate": "1965-02-08",
+    "company": [
+      {
+        "name": "Le gall SA",
+        "revenues": 4743000000,
+        "sharePercentage": 81.2,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Jean SAS",
+        "revenues": 5892000000,
+        "sharePercentage": 52.4,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Falba Giraud figure au 47e rang des fortunes françaises, avec un patrimoine principalement issu du secteur médias. Son groupe contrôle notamment Le gall SA et Jean SAS. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 603,
     "rank": 17,
     "name": "Bertille Guillaume",
     "wealthCategory": "Luxe",
-    "wealth": 4.3485
+    "wealth": 4.3485,
+    "birthDate": "1959-01-22",
+    "company": [
+      {
+        "name": "Clement et Le gall",
+        "revenues": 13894000000,
+        "sharePercentage": 93.6,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Bertille Guillaume figure au 17e rang des fortunes françaises, avec un patrimoine principalement issu du secteur luxe. Son groupe contrôle notamment Clement et Le gall. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 684,
     "rank": 4,
     "name": "Conception Moulin",
     "wealthCategory": "Mode",
-    "wealth": 24.84116
+    "wealth": 24.84116,
+    "birthDate": "1948-12-05",
+    "company": [
+      {
+        "name": "Dupuy et Richard",
+        "revenues": 13827000000,
+        "sharePercentage": 77.8,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Le roux SA",
+        "revenues": 1395000000,
+        "sharePercentage": 53.4,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Blanc EI",
+        "revenues": 13396000000,
+        "sharePercentage": 37.8,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Conception Moulin figure au 4e rang des fortunes françaises, avec un patrimoine principalement issu du secteur mode. Son groupe contrôle notamment Dupuy et Richard, Le roux SA et Blanc EI. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 824,
     "rank": 18,
     "name": "Adrienne Joly",
     "wealthCategory": "Industrie",
-    "wealth": 4.26153
+    "wealth": 4.26153,
+    "birthDate": "1968-12-01",
+    "company": [
+      {
+        "name": "Jacquet EI",
+        "revenues": 9706000000,
+        "sharePercentage": 84.9,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Le gall et Pons",
+        "revenues": 14164000000,
+        "sharePercentage": 95.3,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Fontaine et Durand",
+        "revenues": 4036000000,
+        "sharePercentage": 18.2,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Vincent et Riviere",
+        "revenues": 16260000000,
+        "sharePercentage": 75.7,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Adrienne Joly figure au 18e rang des fortunes françaises, avec un patrimoine principalement issu du secteur industrie. Son groupe contrôle notamment Jacquet EI, Le gall et Pons, Fontaine et Durand et Vincent et Riviere. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 974,
     "rank": 1,
     "name": "Venance Caron",
     "wealthCategory": "Immobilier",
-    "wealth": 119.27073
+    "wealth": 119.27073,
+    "birthDate": "1948-07-21",
+    "company": [
+      {
+        "name": "Michel EURL",
+        "revenues": 7649000000,
+        "sharePercentage": 97.5,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Renault et Rey",
+        "revenues": 10948000000,
+        "sharePercentage": 69.5,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Muller et Louis",
+        "revenues": 8714000000,
+        "sharePercentage": 67.6,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Venance Caron figure au 1er rang des fortunes françaises, avec un patrimoine principalement issu du secteur immobilier. Son groupe contrôle notamment Michel EURL, Renault et Rey et Muller et Louis. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 452,
     "rank": 19,
     "name": "Adolphie Robin",
     "wealthCategory": "Luxe",
-    "wealth": 4.18367
+    "wealth": 4.18367,
+    "birthDate": "1965-04-09",
+    "company": [
+      {
+        "name": "Barbier et Carpentier",
+        "revenues": 12275000000,
+        "sharePercentage": 39.9,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Leclercq et Dufour",
+        "revenues": 7431000000,
+        "sharePercentage": 5.1,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Brun et Lemaire",
+        "revenues": 13734000000,
+        "sharePercentage": 46,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Charpentier GIE",
+        "revenues": 17702000000,
+        "sharePercentage": 77,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Carre SCOP",
+        "revenues": 15174000000,
+        "sharePercentage": 52.4,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Adolphie Robin figure au 19e rang des fortunes françaises, avec un patrimoine principalement issu du secteur luxe. Son groupe contrôle notamment Barbier et Carpentier, Leclercq et Dufour, Brun et Lemaire, Charpentier GIE et Carre SCOP. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 221,
     "rank": 21,
     "name": "Herbert Paris",
     "wealthCategory": "Industrie",
-    "wealth": 3.40408
+    "wealth": 3.40408,
+    "birthDate": "1976-10-27",
+    "company": [
+      {
+        "name": "Masson SCS",
+        "revenues": 17004000000,
+        "sharePercentage": 81.4,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Arnaud GIE",
+        "revenues": 14848000000,
+        "sharePercentage": 8.3,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Fontaine EI",
+        "revenues": 17474000000,
+        "sharePercentage": 94.7,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Masson et Garcia",
+        "revenues": 456000000,
+        "sharePercentage": 18.3,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Herbert Paris figure au 21e rang des fortunes françaises, avec un patrimoine principalement issu du secteur industrie. Son groupe contrôle notamment Masson SCS, Arnaud GIE, Fontaine EI et Masson et Garcia. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 107,
     "rank": 22,
     "name": "Véronique Rey",
     "wealthCategory": "Santé",
-    "wealth": 3.336
+    "wealth": 3.336,
+    "birthDate": "1935-08-25",
+    "company": [
+      {
+        "name": "Berger SCA",
+        "revenues": 19736000000,
+        "sharePercentage": 7.6,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Véronique Rey figure au 22e rang des fortunes françaises, avec un patrimoine principalement issu du secteur santé. Son groupe contrôle notamment Berger SCA. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 202,
     "rank": 38,
     "name": "Adegrin Lopez",
     "wealthCategory": "Distribution",
-    "wealth": 1.66468
+    "wealth": 1.66468,
+    "birthDate": "1978-07-15",
+    "company": [
+      {
+        "name": "Martin et Brunet",
+        "revenues": 15443000000,
+        "sharePercentage": 90.2,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Remy SARL",
+        "revenues": 11678000000,
+        "sharePercentage": 63.4,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Faure et Dupont",
+        "revenues": 2277000000,
+        "sharePercentage": 20.5,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Adegrin Lopez figure au 38e rang des fortunes françaises, avec un patrimoine principalement issu du secteur distribution. Son groupe contrôle notamment Martin et Brunet, Remy SARL et Faure et Dupont. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 24,
     "rank": 10,
     "name": "Angadrême Fernandez",
     "wealthCategory": "Cosmétiques",
-    "wealth": 8.76133
+    "wealth": 8.76133,
+    "birthDate": "1953-03-03",
+    "company": [
+      {
+        "name": "Fabre SA",
+        "revenues": 9085000000,
+        "sharePercentage": 25.6,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Angadrême Fernandez figure au 10e rang des fortunes françaises, avec un patrimoine principalement issu du secteur cosmétiques. Son groupe contrôle notamment Fabre SA. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 569,
     "rank": 33,
     "name": "Cyprien Moulin",
     "wealthCategory": "Finance",
-    "wealth": 2.07296
+    "wealth": 2.07296,
+    "birthDate": "1955-01-14",
+    "company": [
+      {
+        "name": "Nicolas GIE",
+        "revenues": 14476000000,
+        "sharePercentage": 5.4,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Fontaine et Fleury",
+        "revenues": 14784000000,
+        "sharePercentage": 22.5,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Caron SNC",
+        "revenues": 18242000000,
+        "sharePercentage": 39.2,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Cyprien Moulin figure au 33e rang des fortunes françaises, avec un patrimoine principalement issu du secteur finance. Son groupe contrôle notamment Nicolas GIE, Fontaine et Fleury et Caron SNC. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 608,
     "rank": 35,
     "name": "Oger Dumont",
     "wealthCategory": "Finance",
-    "wealth": 1.99087
+    "wealth": 1.99087,
+    "birthDate": "1971-03-08",
+    "company": [
+      {
+        "name": "Gerard SEM",
+        "revenues": 14004000000,
+        "sharePercentage": 36.6,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Gauthier et Louis",
+        "revenues": 8653000000,
+        "sharePercentage": 6.6,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Oger Dumont figure au 35e rang des fortunes françaises, avec un patrimoine principalement issu du secteur finance. Son groupe contrôle notamment Gerard SEM et Gauthier et Louis. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 875,
     "rank": 29,
     "name": "Gaston Girard",
     "wealthCategory": "Santé",
-    "wealth": 2.39125
+    "wealth": 2.39125,
+    "birthDate": "1976-11-26",
+    "company": [
+      {
+        "name": "David SASU",
+        "revenues": 3498000000,
+        "sharePercentage": 79.7,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Lopez et Pons",
+        "revenues": 16616000000,
+        "sharePercentage": 85.8,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Gaston Girard figure au 29e rang des fortunes françaises, avec un patrimoine principalement issu du secteur santé. Son groupe contrôle notamment David SASU et Lopez et Pons. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 425,
     "rank": 16,
     "name": "Gwenaëlle Fernandez",
     "wealthCategory": "Santé",
-    "wealth": 4.68751
+    "wealth": 4.68751,
+    "birthDate": "1966-07-17",
+    "company": [
+      {
+        "name": "Lopez SA",
+        "revenues": 2007000000,
+        "sharePercentage": 88.9,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Gwenaëlle Fernandez figure au 16e rang des fortunes françaises, avec un patrimoine principalement issu du secteur santé. Son groupe contrôle notamment Lopez SA. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 296,
     "rank": 32,
     "name": "M Auguste Fournier",
     "wealthCategory": "Santé",
-    "wealth": 2.22126
+    "wealth": 2.22126,
+    "birthDate": "1948-05-27",
+    "company": [
+      {
+        "name": "Henry SASU",
+        "revenues": 10700000000,
+        "sharePercentage": 55.7,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Paris et Poirier",
+        "revenues": 5567000000,
+        "sharePercentage": 74.4,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Rodriguez SCOP",
+        "revenues": 18914000000,
+        "sharePercentage": 69.4,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "M Auguste Fournier figure au 32e rang des fortunes françaises, avec un patrimoine principalement issu du secteur santé. Son groupe contrôle notamment Henry SASU, Paris et Poirier et Rodriguez SCOP. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 743,
     "rank": 34,
     "name": "Xavière Renaud",
     "wealthCategory": "Télécoms",
-    "wealth": 2.0315
+    "wealth": 2.0315,
+    "birthDate": "1975-11-06",
+    "company": [
+      {
+        "name": "Roy GIE",
+        "revenues": 9271000000,
+        "sharePercentage": 9.3,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Joly et Dupuy",
+        "revenues": 18209000000,
+        "sharePercentage": 37.7,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Blanc SASU",
+        "revenues": 1572000000,
+        "sharePercentage": 73.5,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Xavière Renaud figure au 34e rang des fortunes françaises, avec un patrimoine principalement issu du secteur télécoms. Son groupe contrôle notamment Roy GIE, Joly et Dupuy et Blanc SASU. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 15,
     "rank": 48,
     "name": "Fulbert Mathieu",
     "wealthCategory": "Médias",
-    "wealth": 1.28955
+    "wealth": 1.28955,
+    "birthDate": "1940-09-19",
+    "company": [
+      {
+        "name": "Rodriguez SCS",
+        "revenues": 9353000000,
+        "sharePercentage": 10.9,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Jacquet et Lacroix",
+        "revenues": 17171000000,
+        "sharePercentage": 46.4,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Roy SCS",
+        "revenues": 11026000000,
+        "sharePercentage": 56.7,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Guyot SASU",
+        "revenues": 16141000000,
+        "sharePercentage": 31.9,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Fulbert Mathieu figure au 48e rang des fortunes françaises, avec un patrimoine principalement issu du secteur médias. Son groupe contrôle notamment Rodriguez SCS, Jacquet et Lacroix, Roy SCS et Guyot SASU. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 371,
     "rank": 11,
     "name": "Élzéar Dubois",
     "wealthCategory": "Mode",
-    "wealth": 7.997
+    "wealth": 7.997,
+    "birthDate": "1979-03-16",
+    "company": [
+      {
+        "name": "Lefevre et Dumas",
+        "revenues": 9036000000,
+        "sharePercentage": 23.3,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Dumas et Gaillard",
+        "revenues": 16979000000,
+        "sharePercentage": 55.9,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Lemaire SCA",
+        "revenues": 19299000000,
+        "sharePercentage": 66.8,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Élzéar Dubois figure au 11e rang des fortunes françaises, avec un patrimoine principalement issu du secteur mode. Son groupe contrôle notamment Lefevre et Dumas, Dumas et Gaillard et Lemaire SCA. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 574,
     "rank": 43,
     "name": "Aymon Meunier",
     "wealthCategory": "Mode",
-    "wealth": 1.51066
+    "wealth": 1.51066,
+    "birthDate": "1951-12-19",
+    "company": [
+      {
+        "name": "Sanchez et Nicolas",
+        "revenues": 8069000000,
+        "sharePercentage": 77.7,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Schmitt et Aubry",
+        "revenues": 9405000000,
+        "sharePercentage": 33.3,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Roux et Barre",
+        "revenues": 16234000000,
+        "sharePercentage": 53,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Remy SNC",
+        "revenues": 821000000,
+        "sharePercentage": 23.5,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Aymon Meunier figure au 43e rang des fortunes françaises, avec un patrimoine principalement issu du secteur mode. Son groupe contrôle notamment Sanchez et Nicolas, Schmitt et Aubry, Roux et Barre et Remy SNC. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 351,
     "rank": 5,
     "name": "Lucas Pierre",
     "wealthCategory": "Mode",
-    "wealth": 17.69297
+    "wealth": 17.69297,
+    "birthDate": "1953-12-28",
+    "company": [
+      {
+        "name": "Benoit SNC",
+        "revenues": 4550000000,
+        "sharePercentage": 64.9,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Laine SCS",
+        "revenues": 16591000000,
+        "sharePercentage": 84.6,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Lucas Pierre figure au 5e rang des fortunes françaises, avec un patrimoine principalement issu du secteur mode. Son groupe contrôle notamment Benoit SNC et Laine SCS. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 899,
     "rank": 49,
     "name": "Prof Yvonne Le roux",
     "wealthCategory": "Immobilier",
-    "wealth": 1.24638
+    "wealth": 1.24638,
+    "birthDate": "1945-12-15",
+    "company": [
+      {
+        "name": "Masson et Brun",
+        "revenues": 9369000000,
+        "sharePercentage": 70.8,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Gautier SNC",
+        "revenues": 18378000000,
+        "sharePercentage": 22.9,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Berger EURL",
+        "revenues": 1746000000,
+        "sharePercentage": 17.1,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Robin SCS",
+        "revenues": 461000000,
+        "sharePercentage": 27.6,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Barre SARL",
+        "revenues": 11593000000,
+        "sharePercentage": 72.2,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Prof Yvonne Le roux figure au 49e rang des fortunes françaises, avec un patrimoine principalement issu du secteur immobilier. Son groupe contrôle notamment Masson et Brun, Gautier SNC, Berger EURL, Robin SCS et Barre SARL. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 499,
     "rank": 42,
     "name": "M Boniface Philippe",
     "wealthCategory": "Télécoms",
-    "wealth": 1.54149
+    "wealth": 1.54149,
+    "birthDate": "1983-01-21",
+    "company": [
+      {
+        "name": "Gonzalez GIE",
+        "revenues": 1740000000,
+        "sharePercentage": 76.4,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Bertrand SCOP",
+        "revenues": 16833000000,
+        "sharePercentage": 91.2,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Olivier EURL",
+        "revenues": 13214000000,
+        "sharePercentage": 53.2,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "M Boniface Philippe figure au 42e rang des fortunes françaises, avec un patrimoine principalement issu du secteur télécoms. Son groupe contrôle notamment Gonzalez GIE, Bertrand SCOP et Olivier EURL. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 520,
     "rank": 15,
     "name": "M Alban Le roux",
     "wealthCategory": "Médias",
-    "wealth": 5.06296
+    "wealth": 5.06296,
+    "birthDate": "1961-01-28",
+    "company": [
+      {
+        "name": "Aubert et Brunet",
+        "revenues": 18535000000,
+        "sharePercentage": 24.9,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "M Alban Le roux figure au 15e rang des fortunes françaises, avec un patrimoine principalement issu du secteur médias. Son groupe contrôle notamment Aubert et Brunet. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 727,
     "rank": 13,
     "name": "Sylvestre Poirier",
     "wealthCategory": "Immobilier",
-    "wealth": 6.02264
+    "wealth": 6.02264,
+    "birthDate": "1973-05-18",
+    "company": [
+      {
+        "name": "Girard et Robin",
+        "revenues": 19403000000,
+        "sharePercentage": 40.3,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Marchand et Lefevre",
+        "revenues": 18835000000,
+        "sharePercentage": 76.2,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Marty et Joly",
+        "revenues": 9136000000,
+        "sharePercentage": 7,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Sylvestre Poirier figure au 13e rang des fortunes françaises, avec un patrimoine principalement issu du secteur immobilier. Son groupe contrôle notamment Girard et Robin, Marchand et Lefevre et Marty et Joly. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 330,
     "rank": 2,
     "name": "Mélanie Martinez",
     "wealthCategory": "Mode",
-    "wealth": 57.04253
+    "wealth": 57.04253,
+    "birthDate": "1968-11-18",
+    "company": [
+      {
+        "name": "Simon et Colin",
+        "revenues": 15040000000,
+        "sharePercentage": 28.4,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Huet SASU",
+        "revenues": 8712000000,
+        "sharePercentage": 18.6,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Mélanie Martinez figure au 2e rang des fortunes françaises, avec un patrimoine principalement issu du secteur mode. Son groupe contrôle notamment Simon et Colin et Huet SASU. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 792,
     "rank": 7,
     "name": "Aglaé Dupont",
     "wealthCategory": "Industrie",
-    "wealth": 11.74604
+    "wealth": 11.74604,
+    "birthDate": "1961-09-22",
+    "company": [
+      {
+        "name": "Charpentier et Lefebvre",
+        "revenues": 1969000000,
+        "sharePercentage": 78.2,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Lambert et Fournier",
+        "revenues": 14820000000,
+        "sharePercentage": 43.1,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Schmitt SNC",
+        "revenues": 7009000000,
+        "sharePercentage": 61.1,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Aglaé Dupont figure au 7e rang des fortunes françaises, avec un patrimoine principalement issu du secteur industrie. Son groupe contrôle notamment Charpentier et Lefebvre, Lambert et Fournier et Schmitt SNC. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 12,
     "rank": 23,
     "name": "Élia Carpentier",
     "wealthCategory": "Mode",
-    "wealth": 3.19304
+    "wealth": 3.19304,
+    "birthDate": "1937-04-15",
+    "company": [
+      {
+        "name": "Gerard et Moulin",
+        "revenues": 18538000000,
+        "sharePercentage": 62,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Arnaud SA",
+        "revenues": 8833000000,
+        "sharePercentage": 67.3,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Marchal et Nicolas",
+        "revenues": 751000000,
+        "sharePercentage": 81.7,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Giraud SCS",
+        "revenues": 1926000000,
+        "sharePercentage": 74.8,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Élia Carpentier figure au 23e rang des fortunes françaises, avec un patrimoine principalement issu du secteur mode. Son groupe contrôle notamment Gerard et Moulin, Arnaud SA, Marchal et Nicolas et Giraud SCS. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 201,
     "rank": 45,
     "name": "Azélie Petit",
     "wealthCategory": "Santé",
-    "wealth": 1.43261
+    "wealth": 1.43261,
+    "birthDate": "1946-03-16",
+    "company": [
+      {
+        "name": "Guillot SNC",
+        "revenues": 17571000000,
+        "sharePercentage": 27.9,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Bertrand SCOP",
+        "revenues": 16309000000,
+        "sharePercentage": 39.1,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Berger et Jacquet",
+        "revenues": 9652000000,
+        "sharePercentage": 17.4,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Cousin EURL",
+        "revenues": 15212000000,
+        "sharePercentage": 96.6,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Maillard SCA",
+        "revenues": 19332000000,
+        "sharePercentage": 16.7,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Azélie Petit figure au 45e rang des fortunes françaises, avec un patrimoine principalement issu du secteur santé. Son groupe contrôle notamment Guillot SNC, Bertrand SCOP, Berger et Jacquet, Cousin EURL et Maillard SCA. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   },
   {
     "id": 918,
     "rank": 24,
     "name": "Sylvie Morel",
     "wealthCategory": "Agro-alimentaire",
-    "wealth": 2.92089
+    "wealth": 2.92089,
+    "birthDate": "1950-07-04",
+    "company": [
+      {
+        "name": "Fernandez et Riviere",
+        "revenues": 1840000000,
+        "sharePercentage": 21.1,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Sylvie Morel figure au 24e rang des fortunes françaises, avec un patrimoine principalement issu du secteur agro-alimentaire. Son groupe contrôle notamment Fernandez et Riviere. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées."
   }
 ]
