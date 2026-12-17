@@ -1,0 +1,352 @@
+[
+  {
+    "id": 196,
+    "rank": 3,
+    "name": "Artémis Prevost",
+    "wealthCategory": "Santé",
+    "wealth": 31.23377
+  },
+  {
+    "id": 636,
+    "rank": 25,
+    "name": "Valentin Guyot",
+    "wealthCategory": "Distribution",
+    "wealth": 2.8772
+  },
+  {
+    "id": 2,
+    "rank": 39,
+    "name": "Angélique Legrand",
+    "wealthCategory": "Luxe",
+    "wealth": 1.64495
+  },
+  {
+    "id": 919,
+    "rank": 37,
+    "name": "Job Rolland",
+    "wealthCategory": "Mode",
+    "wealth": 1.85943
+  },
+  {
+    "id": 548,
+    "rank": 27,
+    "name": "Valère Schmitt",
+    "wealthCategory": "Télécoms",
+    "wealth": 2.4928
+  },
+  {
+    "id": 269,
+    "rank": 9,
+    "name": "Rachid Martinez",
+    "wealthCategory": "Mode",
+    "wealth": 9.66307
+  },
+  {
+    "id": 459,
+    "rank": 14,
+    "name": "Mlle Aloïse David",
+    "wealthCategory": "Médias",
+    "wealth": 5.82163
+  },
+  {
+    "id": 771,
+    "rank": 6,
+    "name": "Clovis Bernard",
+    "wealthCategory": "Immobilier",
+    "wealth": 16.07858
+  },
+  {
+    "id": 304,
+    "rank": 31,
+    "name": "Adam Lucas",
+    "wealthCategory": "Cosmétiques",
+    "wealth": 2.32089
+  },
+  {
+    "id": 932,
+    "rank": 46,
+    "name": "M Noël Poirier",
+    "wealthCategory": "Industrie",
+    "wealth": 1.40396
+  },
+  {
+    "id": 421,
+    "rank": 41,
+    "name": "Philémon Aubry",
+    "wealthCategory": "Industrie",
+    "wealth": 1.57295
+  },
+  {
+    "id": 98,
+    "rank": 12,
+    "name": "Prof Eudoxie Remy",
+    "wealthCategory": "Luxe",
+    "wealth": 6.51299
+  },
+  {
+    "id": 128,
+    "rank": 30,
+    "name": "Priscille Barre",
+    "wealthCategory": "Cosmétiques",
+    "wealth": 2.36825
+  },
+  {
+    "id": 72,
+    "rank": 40,
+    "name": "Venceslas Leclerc",
+    "wealthCategory": "Distribution",
+    "wealth": 1.60505
+  },
+  {
+    "id": 880,
+    "rank": 44,
+    "name": "Mme Francia Brunet",
+    "wealthCategory": "Cosmétiques",
+    "wealth": 1.46185
+  },
+  {
+    "id": 920,
+    "rank": 28,
+    "name": "Annabelle Fleury",
+    "wealthCategory": "Distribution",
+    "wealth": 2.44294
+  },
+  {
+    "id": 888,
+    "rank": 20,
+    "name": "Constantin Schneider",
+    "wealthCategory": "Télécoms",
+    "wealth": 3.90264
+  },
+  {
+    "id": 220,
+    "rank": 26,
+    "name": "Lucie Louis",
+    "wealthCategory": "Cosmétiques",
+    "wealth": 2.73594
+  },
+  {
+    "id": 615,
+    "rank": 50,
+    "name": "Clotilde Caron",
+    "wealthCategory": "Mode",
+    "wealth": 1.22145
+  },
+  {
+    "id": 444,
+    "rank": 8,
+    "name": "Valérie Marty",
+    "wealthCategory": "Industrie",
+    "wealth": 11.37097
+  },
+  {
+    "id": 516,
+    "rank": 36,
+    "name": "Pécine Lambert",
+    "wealthCategory": "Télécoms",
+    "wealth": 1.89738
+  },
+  {
+    "id": 363,
+    "rank": 47,
+    "name": "Falba Giraud",
+    "wealthCategory": "Médias",
+    "wealth": 1.3181
+  },
+  {
+    "id": 603,
+    "rank": 17,
+    "name": "Bertille Guillaume",
+    "wealthCategory": "Luxe",
+    "wealth": 4.3485
+  },
+  {
+    "id": 684,
+    "rank": 4,
+    "name": "Conception Moulin",
+    "wealthCategory": "Mode",
+    "wealth": 24.84116
+  },
+  {
+    "id": 824,
+    "rank": 18,
+    "name": "Adrienne Joly",
+    "wealthCategory": "Industrie",
+    "wealth": 4.26153
+  },
+  {
+    "id": 974,
+    "rank": 1,
+    "name": "Venance Caron",
+    "wealthCategory": "Immobilier",
+    "wealth": 119.27073
+  },
+  {
+    "id": 452,
+    "rank": 19,
+    "name": "Adolphie Robin",
+    "wealthCategory": "Luxe",
+    "wealth": 4.18367
+  },
+  {
+    "id": 221,
+    "rank": 21,
+    "name": "Herbert Paris",
+    "wealthCategory": "Industrie",
+    "wealth": 3.40408
+  },
+  {
+    "id": 107,
+    "rank": 22,
+    "name": "Véronique Rey",
+    "wealthCategory": "Santé",
+    "wealth": 3.336
+  },
+  {
+    "id": 202,
+    "rank": 38,
+    "name": "Adegrin Lopez",
+    "wealthCategory": "Distribution",
+    "wealth": 1.66468
+  },
+  {
+    "id": 24,
+    "rank": 10,
+    "name": "Angadrême Fernandez",
+    "wealthCategory": "Cosmétiques",
+    "wealth": 8.76133
+  },
+  {
+    "id": 569,
+    "rank": 33,
+    "name": "Cyprien Moulin",
+    "wealthCategory": "Finance",
+    "wealth": 2.07296
+  },
+  {
+    "id": 608,
+    "rank": 35,
+    "name": "Oger Dumont",
+    "wealthCategory": "Finance",
+    "wealth": 1.99087
+  },
+  {
+    "id": 875,
+    "rank": 29,
+    "name": "Gaston Girard",
+    "wealthCategory": "Santé",
+    "wealth": 2.39125
+  },
+  {
+    "id": 425,
+    "rank": 16,
+    "name": "Gwenaëlle Fernandez",
+    "wealthCategory": "Santé",
+    "wealth": 4.68751
+  },
+  {
+    "id": 296,
+    "rank": 32,
+    "name": "M Auguste Fournier",
+    "wealthCategory": "Santé",
+    "wealth": 2.22126
+  },
+  {
+    "id": 743,
+    "rank": 34,
+    "name": "Xavière Renaud",
+    "wealthCategory": "Télécoms",
+    "wealth": 2.0315
+  },
+  {
+    "id": 15,
+    "rank": 48,
+    "name": "Fulbert Mathieu",
+    "wealthCategory": "Médias",
+    "wealth": 1.28955
+  },
+  {
+    "id": 371,
+    "rank": 11,
+    "name": "Élzéar Dubois",
+    "wealthCategory": "Mode",
+    "wealth": 7.997
+  },
+  {
+    "id": 574,
+    "rank": 43,
+    "name": "Aymon Meunier",
+    "wealthCategory": "Mode",
+    "wealth": 1.51066
+  },
+  {
+    "id": 351,
+    "rank": 5,
+    "name": "Lucas Pierre",
+    "wealthCategory": "Mode",
+    "wealth": 17.69297
+  },
+  {
+    "id": 899,
+    "rank": 49,
+    "name": "Prof Yvonne Le roux",
+    "wealthCategory": "Immobilier",
+    "wealth": 1.24638
+  },
+  {
+    "id": 499,
+    "rank": 42,
+    "name": "M Boniface Philippe",
+    "wealthCategory": "Télécoms",
+    "wealth": 1.54149
+  },
+  {
+    "id": 520,
+    "rank": 15,
+    "name": "M Alban Le roux",
+    "wealthCategory": "Médias",
+    "wealth": 5.06296
+  },
+  {
+    "id": 727,
+    "rank": 13,
+    "name": "Sylvestre Poirier",
+    "wealthCategory": "Immobilier",
+    "wealth": 6.02264
+  },
+  {
+    "id": 330,
+    "rank": 2,
+    "name": "Mélanie Martinez",
+    "wealthCategory": "Mode",
+    "wealth": 57.04253
+  },
+  {
+    "id": 792,
+    "rank": 7,
+    "name": "Aglaé Dupont",
+    "wealthCategory": "Industrie",
+    "wealth": 11.74604
+  },
+  {
+    "id": 12,
+    "rank": 23,
+    "name": "Élia Carpentier",
+    "wealthCategory": "Mode",
+    "wealth": 3.19304
+  },
+  {
+    "id": 201,
+    "rank": 45,
+    "name": "Azélie Petit",
+    "wealthCategory": "Santé",
+    "wealth": 1.43261
+  },
+  {
+    "id": 918,
+    "rank": 24,
+    "name": "Sylvie Morel",
+    "wealthCategory": "Agro-alimentaire",
+    "wealth": 2.92089
+  }
+]

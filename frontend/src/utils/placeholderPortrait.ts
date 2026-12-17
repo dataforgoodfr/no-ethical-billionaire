@@ -1,0 +1,3 @@
+// TODO: temporary placeholder, delete this file once real portraits come from the data.
+export const PLACEHOLDER_PORTRAIT =
+  'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHJlY3Qgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiBmaWxsPSIjZTVlN2ViIi8+PGNpcmNsZSBjeD0iMjQiIGN5PSIxOSIgcj0iOCIgZmlsbD0iIzljYTNhZiIvPjxwYXRoIGQ9Ik04IDQ0YzItOSA5LTE0IDE2LTE0czE0IDUgMTYgMTR6IiBmaWxsPSIjOWNhM2FmIi8+PC9zdmc+'
