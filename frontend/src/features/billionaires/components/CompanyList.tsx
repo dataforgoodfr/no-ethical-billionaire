@@ -18,7 +18,7 @@ export function CompanyList({ companies }: CompanyListProps) {
   return (
     // role="list" keeps list semantics in Safari/VoiceOver, which drops them with list-style: none
     <ul role="list" className="grid grid-cols-2 gap-4">
-      {companies.map(({ name, revenues, sharePercentage, sourceLink }) => (
+      {companies.map(({ name, revenue, sharePercentage, sourceLink }) => (
         <li
           key={name}
           className="flex flex-col items-center gap-2 rounded-lg bg-card-peach p-3 text-center wrap-break-word hyphens-auto"
@@ -31,7 +31,7 @@ export function CompanyList({ companies }: CompanyListProps) {
           </span>
           <h3 className="font-bold">{name}</h3>
           <p className="text-muted">
-            <span className="block">{formatEurosCompact(revenues)}</span> de chiffre d’affaires
+            <span className="block">{formatEurosCompact(revenue)}</span> de chiffre d’affaires
           </p>
           <p className="text-muted">
             <span className="block">{percentFormatter.format(sharePercentage / 100)}</span> des parts
@@ -39,9 +39,11 @@ export function CompanyList({ companies }: CompanyListProps) {
           </p>
           <a
             href={sourceLink}
+            target="_blank"
+            rel="noreferrer"
             className="mt-auto inline-flex min-h-11 items-center underline focus-visible:outline-2 focus-visible:outline-gray-900"
           >
-            Source<span className="sr-only"> : {name}</span>
+            Source<span className="sr-only"> (nouvel onglet)</span>
           </a>
         </li>
       ))}

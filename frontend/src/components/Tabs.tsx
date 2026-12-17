@@ -9,11 +9,10 @@ interface Tab {
 
 interface TabsProps {
   tabs: readonly Tab[]
-  labelledBy: string
 }
 
 // WAI-ARIA tabs pattern: https://www.w3.org/WAI/ARIA/apg/patterns/tabs/
-export function Tabs({ tabs, labelledBy }: TabsProps) {
+export function Tabs({ tabs }: TabsProps) {
   const baseId = useId()
   const [selectedIndex, setSelectedIndex] = useState(0)
   const tabRefs = useRef<(HTMLButtonElement | null)[]>([])
@@ -46,7 +45,6 @@ export function Tabs({ tabs, labelledBy }: TabsProps) {
     <div>
       <div
         role="tablist"
-        aria-labelledby={labelledBy}
         onKeyDown={handleKeyDown}
         className="flex flex-wrap border-b border-gray-300"
       >

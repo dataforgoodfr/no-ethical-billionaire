@@ -9,31 +9,31 @@
     "company": [
       {
         "name": "Guillot et Muller",
-        "revenues": 8951000000,
+        "revenue": 8951000000,
         "sharePercentage": 26.2,
         "sourceLink": "#"
       },
       {
         "name": "Fleury et Legrand",
-        "revenues": 13238000000,
+        "revenue": 13238000000,
         "sharePercentage": 94.2,
         "sourceLink": "#"
       },
       {
         "name": "Rodriguez et Laurent",
-        "revenues": 6145000000,
+        "revenue": 6145000000,
         "sharePercentage": 11.2,
         "sourceLink": "#"
       },
       {
         "name": "David SA",
-        "revenues": 7629000000,
+        "revenue": 7629000000,
         "sharePercentage": 39.5,
         "sourceLink": "#"
       },
       {
         "name": "Lemoine SCOP",
-        "revenues": 6263000000,
+        "revenue": 6263000000,
         "sharePercentage": 7,
         "sourceLink": "#"
       }
@@ -50,25 +50,25 @@
     "company": [
       {
         "name": "Riviere et Rousseau",
-        "revenues": 2014000000,
+        "revenue": 2014000000,
         "sharePercentage": 95.3,
         "sourceLink": "#"
       },
       {
         "name": "Dumas et Girard",
-        "revenues": 19167000000,
+        "revenue": 19167000000,
         "sharePercentage": 86.5,
         "sourceLink": "#"
       },
       {
         "name": "Richard et Fournier",
-        "revenues": 7138000000,
+        "revenue": 7138000000,
         "sharePercentage": 9.8,
         "sourceLink": "#"
       },
       {
         "name": "Bonnet SARL",
-        "revenues": 9633000000,
+        "revenue": 9633000000,
         "sharePercentage": 6.9,
         "sourceLink": "#"
       }
@@ -85,25 +85,25 @@
     "company": [
       {
         "name": "Bernard et Lecomte",
-        "revenues": 2218000000,
+        "revenue": 2218000000,
         "sharePercentage": 61.7,
         "sourceLink": "#"
       },
       {
         "name": "Faure et Philippe",
-        "revenues": 7266000000,
+        "revenue": 7266000000,
         "sharePercentage": 65.1,
         "sourceLink": "#"
       },
       {
         "name": "Deschamps SA",
-        "revenues": 11653000000,
+        "revenue": 11653000000,
         "sharePercentage": 11.5,
         "sourceLink": "#"
       },
       {
         "name": "Leclerc et Colin",
-        "revenues": 13582000000,
+        "revenue": 13582000000,
         "sharePercentage": 68.5,
         "sourceLink": "#"
       }
@@ -120,25 +120,25 @@
     "company": [
       {
         "name": "Pons SA",
-        "revenues": 17844000000,
+        "revenue": 17844000000,
         "sharePercentage": 73.8,
         "sourceLink": "#"
       },
       {
         "name": "Lefebvre SA",
-        "revenues": 12224000000,
+        "revenue": 12224000000,
         "sharePercentage": 67.6,
         "sourceLink": "#"
       },
       {
         "name": "Duval SNC",
-        "revenues": 17488000000,
+        "revenue": 17488000000,
         "sharePercentage": 6.3,
         "sourceLink": "#"
       },
       {
         "name": "Clement EI",
-        "revenues": 16087000000,
+        "revenue": 16087000000,
         "sharePercentage": 25.4,
         "sourceLink": "#"
       }
@@ -155,19 +155,19 @@
     "company": [
       {
         "name": "Benoit SA",
-        "revenues": 4361000000,
+        "revenue": 4361000000,
         "sharePercentage": 81.1,
         "sourceLink": "#"
       },
       {
         "name": "Barbier GIE",
-        "revenues": 15350000000,
+        "revenue": 15350000000,
         "sharePercentage": 38.4,
         "sourceLink": "#"
       },
       {
         "name": "Guerin SCA",
-        "revenues": 5232000000,
+        "revenue": 5232000000,
         "sharePercentage": 61.2,
         "sourceLink": "#"
       }
@@ -184,7 +184,7 @@
     "company": [
       {
         "name": "Muller SEM",
-        "revenues": 18313000000,
+        "revenue": 18313000000,
         "sharePercentage": 51.8,
         "sourceLink": "#"
       }
@@ -201,7 +201,7 @@
     "company": [
       {
         "name": "Gaillard SCA",
-        "revenues": 19643000000,
+        "revenue": 19643000000,
         "sharePercentage": 57.7,
         "sourceLink": "#"
       }
@@ -218,31 +218,31 @@
     "company": [
       {
         "name": "Adam SNC",
-        "revenues": 17773000000,
+        "revenue": 17773000000,
         "sharePercentage": 82.3,
         "sourceLink": "#"
       },
       {
         "name": "Noel SA",
-        "revenues": 13831000000,
+        "revenue": 13831000000,
         "sharePercentage": 59.7,
         "sourceLink": "#"
       },
       {
         "name": "Fleury et Lacroix",
-        "revenues": 7316000000,
+        "revenue": 7316000000,
         "sharePercentage": 94.7,
         "sourceLink": "#"
       },
       {
         "name": "Lemaire et Vincent",
-        "revenues": 8525000000,
+        "revenue": 8525000000,
         "sharePercentage": 54.2,
         "sourceLink": "#"
       },
       {
         "name": "Remy GIE",
-        "revenues": 15494000000,
+        "revenue": 15494000000,
         "sharePercentage": 67.4,
         "sourceLink": "#"
       }
@@ -259,25 +259,25 @@
     "company": [
       {
         "name": "Charles EURL",
-        "revenues": 9315000000,
+        "revenue": 9315000000,
         "sharePercentage": 26.9,
         "sourceLink": "#"
       },
       {
         "name": "Perrot et Nguyen",
-        "revenues": 14126000000,
+        "revenue": 14126000000,
         "sharePercentage": 13.8,
         "sourceLink": "#"
       },
       {
         "name": "Leroy GIE",
-        "revenues": 14375000000,
+        "revenue": 14375000000,
         "sharePercentage": 96.8,
         "sourceLink": "#"
       },
       {
         "name": "Dufour SCOP",
-        "revenues": 2394000000,
+        "revenue": 2394000000,
         "sharePercentage": 41.1,
         "sourceLink": "#"
       }
@@ -294,19 +294,19 @@
     "company": [
       {
         "name": "Philippe et Gerard",
-        "revenues": 1078000000,
+        "revenue": 1078000000,
         "sharePercentage": 27.4,
         "sourceLink": "#"
       },
       {
         "name": "Da silva et Garcia",
-        "revenues": 2012000000,
+        "revenue": 2012000000,
         "sharePercentage": 7.2,
         "sourceLink": "#"
       },
       {
         "name": "Dumont SASU",
-        "revenues": 1197000000,
+        "revenue": 1197000000,
         "sharePercentage": 43.9,
         "sourceLink": "#"
       }
@@ -323,25 +323,25 @@
     "company": [
       {
         "name": "Gautier SCS",
-        "revenues": 1566000000,
+        "revenue": 1566000000,
         "sharePercentage": 67.1,
         "sourceLink": "#"
       },
       {
         "name": "Girard SCS",
-        "revenues": 1557000000,
+        "revenue": 1557000000,
         "sharePercentage": 96.3,
         "sourceLink": "#"
       },
       {
         "name": "Moreau et Garcia",
-        "revenues": 10058000000,
+        "revenue": 10058000000,
         "sharePercentage": 27,
         "sourceLink": "#"
       },
       {
         "name": "Vidal et Martin",
-        "revenues": 5481000000,
+        "revenue": 5481000000,
         "sharePercentage": 56.5,
         "sourceLink": "#"
       }
@@ -358,19 +358,19 @@
     "company": [
       {
         "name": "Leclerc et Leroux",
-        "revenues": 8394000000,
+        "revenue": 8394000000,
         "sharePercentage": 78.9,
         "sourceLink": "#"
       },
       {
         "name": "Dumas et Bernard",
-        "revenues": 5710000000,
+        "revenue": 5710000000,
         "sharePercentage": 61.8,
         "sourceLink": "#"
       },
       {
         "name": "Olivier et Robert",
-        "revenues": 17325000000,
+        "revenue": 17325000000,
         "sharePercentage": 89.7,
         "sourceLink": "#"
       }
@@ -387,31 +387,31 @@
     "company": [
       {
         "name": "Pierre et Dupuis",
-        "revenues": 12842000000,
+        "revenue": 12842000000,
         "sharePercentage": 54.7,
         "sourceLink": "#"
       },
       {
         "name": "Martinez et Fernandez",
-        "revenues": 2897000000,
+        "revenue": 2897000000,
         "sharePercentage": 44.7,
         "sourceLink": "#"
       },
       {
         "name": "Vasseur GIE",
-        "revenues": 246000000,
+        "revenue": 246000000,
         "sharePercentage": 36.4,
         "sourceLink": "#"
       },
       {
         "name": "Charpentier et Henry",
-        "revenues": 9978000000,
+        "revenue": 9978000000,
         "sharePercentage": 25.1,
         "sourceLink": "#"
       },
       {
         "name": "Roussel et Mathieu",
-        "revenues": 5885000000,
+        "revenue": 5885000000,
         "sharePercentage": 75.8,
         "sourceLink": "#"
       }
@@ -428,31 +428,31 @@
     "company": [
       {
         "name": "Paul et Dupont",
-        "revenues": 1113000000,
+        "revenue": 1113000000,
         "sharePercentage": 68.8,
         "sourceLink": "#"
       },
       {
         "name": "Laine et Duval",
-        "revenues": 6618000000,
+        "revenue": 6618000000,
         "sharePercentage": 78.6,
         "sourceLink": "#"
       },
       {
         "name": "Bonnet et Schmitt",
-        "revenues": 11195000000,
+        "revenue": 11195000000,
         "sharePercentage": 16.3,
         "sourceLink": "#"
       },
       {
         "name": "Arnaud et Petit",
-        "revenues": 6213000000,
+        "revenue": 6213000000,
         "sharePercentage": 5.3,
         "sourceLink": "#"
       },
       {
         "name": "Barre SARL",
-        "revenues": 19181000000,
+        "revenue": 19181000000,
         "sharePercentage": 7.4,
         "sourceLink": "#"
       }
@@ -469,31 +469,31 @@
     "company": [
       {
         "name": "Philippe et Fontaine",
-        "revenues": 2129000000,
+        "revenue": 2129000000,
         "sharePercentage": 58.6,
         "sourceLink": "#"
       },
       {
         "name": "Baron et Simon",
-        "revenues": 10135000000,
+        "revenue": 10135000000,
         "sharePercentage": 94.1,
         "sourceLink": "#"
       },
       {
         "name": "Blanchard EURL",
-        "revenues": 4191000000,
+        "revenue": 4191000000,
         "sharePercentage": 51.5,
         "sourceLink": "#"
       },
       {
         "name": "Leclerc SA",
-        "revenues": 9030000000,
+        "revenue": 9030000000,
         "sharePercentage": 81.9,
         "sourceLink": "#"
       },
       {
         "name": "Renault et Joly",
-        "revenues": 2352000000,
+        "revenue": 2352000000,
         "sharePercentage": 15.4,
         "sourceLink": "#"
       }
@@ -510,25 +510,25 @@
     "company": [
       {
         "name": "Clement et Simon",
-        "revenues": 13050000000,
+        "revenue": 13050000000,
         "sharePercentage": 39.3,
         "sourceLink": "#"
       },
       {
         "name": "Vincent SEM",
-        "revenues": 13115000000,
+        "revenue": 13115000000,
         "sharePercentage": 33.9,
         "sourceLink": "#"
       },
       {
         "name": "Picard et Prevost",
-        "revenues": 10798000000,
+        "revenue": 10798000000,
         "sharePercentage": 83.9,
         "sourceLink": "#"
       },
       {
         "name": "Richard et Vasseur",
-        "revenues": 19160000000,
+        "revenue": 19160000000,
         "sharePercentage": 31.7,
         "sourceLink": "#"
       }
@@ -545,31 +545,31 @@
     "company": [
       {
         "name": "Charpentier et Robin",
-        "revenues": 16759000000,
+        "revenue": 16759000000,
         "sharePercentage": 40,
         "sourceLink": "#"
       },
       {
         "name": "Mathieu et Lucas",
-        "revenues": 6791000000,
+        "revenue": 6791000000,
         "sharePercentage": 77.3,
         "sourceLink": "#"
       },
       {
         "name": "Meunier SARL",
-        "revenues": 2118000000,
+        "revenue": 2118000000,
         "sharePercentage": 87.7,
         "sourceLink": "#"
       },
       {
         "name": "Mercier SCS",
-        "revenues": 6814000000,
+        "revenue": 6814000000,
         "sharePercentage": 32,
         "sourceLink": "#"
       },
       {
         "name": "Nicolas GIE",
-        "revenues": 1903000000,
+        "revenue": 1903000000,
         "sharePercentage": 31.9,
         "sourceLink": "#"
       }
@@ -586,13 +586,13 @@
     "company": [
       {
         "name": "Garcia SCS",
-        "revenues": 18988000000,
+        "revenue": 18988000000,
         "sharePercentage": 29.5,
         "sourceLink": "#"
       },
       {
         "name": "Pons SA",
-        "revenues": 11614000000,
+        "revenue": 11614000000,
         "sharePercentage": 69.4,
         "sourceLink": "#"
       }
@@ -609,19 +609,19 @@
     "company": [
       {
         "name": "Leroy GIE",
-        "revenues": 3214000000,
+        "revenue": 3214000000,
         "sharePercentage": 85.6,
         "sourceLink": "#"
       },
       {
         "name": "Girard EI",
-        "revenues": 10809000000,
+        "revenue": 10809000000,
         "sharePercentage": 82.2,
         "sourceLink": "#"
       },
       {
         "name": "Aubert et Perrin",
-        "revenues": 13294000000,
+        "revenue": 13294000000,
         "sharePercentage": 51.4,
         "sourceLink": "#"
       }
@@ -638,31 +638,31 @@
     "company": [
       {
         "name": "Perrin et Le gall",
-        "revenues": 11483000000,
+        "revenue": 11483000000,
         "sharePercentage": 25.6,
         "sourceLink": "#"
       },
       {
         "name": "Mathieu et Cousin",
-        "revenues": 1425000000,
+        "revenue": 1425000000,
         "sharePercentage": 23.2,
         "sourceLink": "#"
       },
       {
         "name": "Fournier SEM",
-        "revenues": 4888000000,
+        "revenue": 4888000000,
         "sharePercentage": 38.9,
         "sourceLink": "#"
       },
       {
         "name": "Brun et Petit",
-        "revenues": 9096000000,
+        "revenue": 9096000000,
         "sharePercentage": 53.8,
         "sourceLink": "#"
       },
       {
         "name": "Dupont et Adam",
-        "revenues": 14327000000,
+        "revenue": 14327000000,
         "sharePercentage": 98.5,
         "sourceLink": "#"
       }
@@ -679,25 +679,25 @@
     "company": [
       {
         "name": "Carpentier SEM",
-        "revenues": 4077000000,
+        "revenue": 4077000000,
         "sharePercentage": 53.4,
         "sourceLink": "#"
       },
       {
         "name": "Julien et David",
-        "revenues": 4620000000,
+        "revenue": 4620000000,
         "sharePercentage": 79.2,
         "sourceLink": "#"
       },
       {
         "name": "Dubois EI",
-        "revenues": 18104000000,
+        "revenue": 18104000000,
         "sharePercentage": 47,
         "sourceLink": "#"
       },
       {
         "name": "Adam et Gaillard",
-        "revenues": 2117000000,
+        "revenue": 2117000000,
         "sharePercentage": 68.4,
         "sourceLink": "#"
       }
@@ -714,13 +714,13 @@
     "company": [
       {
         "name": "Le gall SA",
-        "revenues": 4743000000,
+        "revenue": 4743000000,
         "sharePercentage": 81.2,
         "sourceLink": "#"
       },
       {
         "name": "Jean SAS",
-        "revenues": 5892000000,
+        "revenue": 5892000000,
         "sharePercentage": 52.4,
         "sourceLink": "#"
       }
@@ -737,7 +737,7 @@
     "company": [
       {
         "name": "Clement et Le gall",
-        "revenues": 13894000000,
+        "revenue": 13894000000,
         "sharePercentage": 93.6,
         "sourceLink": "#"
       }
@@ -754,19 +754,19 @@
     "company": [
       {
         "name": "Dupuy et Richard",
-        "revenues": 13827000000,
+        "revenue": 13827000000,
         "sharePercentage": 77.8,
         "sourceLink": "#"
       },
       {
         "name": "Le roux SA",
-        "revenues": 1395000000,
+        "revenue": 1395000000,
         "sharePercentage": 53.4,
         "sourceLink": "#"
       },
       {
         "name": "Blanc EI",
-        "revenues": 13396000000,
+        "revenue": 13396000000,
         "sharePercentage": 37.8,
         "sourceLink": "#"
       }
@@ -783,25 +783,25 @@
     "company": [
       {
         "name": "Jacquet EI",
-        "revenues": 9706000000,
+        "revenue": 9706000000,
         "sharePercentage": 84.9,
         "sourceLink": "#"
       },
       {
         "name": "Le gall et Pons",
-        "revenues": 14164000000,
+        "revenue": 14164000000,
         "sharePercentage": 95.3,
         "sourceLink": "#"
       },
       {
         "name": "Fontaine et Durand",
-        "revenues": 4036000000,
+        "revenue": 4036000000,
         "sharePercentage": 18.2,
         "sourceLink": "#"
       },
       {
         "name": "Vincent et Riviere",
-        "revenues": 16260000000,
+        "revenue": 16260000000,
         "sharePercentage": 75.7,
         "sourceLink": "#"
       }
@@ -818,19 +818,19 @@
     "company": [
       {
         "name": "Michel EURL",
-        "revenues": 7649000000,
+        "revenue": 7649000000,
         "sharePercentage": 97.5,
         "sourceLink": "#"
       },
       {
         "name": "Renault et Rey",
-        "revenues": 10948000000,
+        "revenue": 10948000000,
         "sharePercentage": 69.5,
         "sourceLink": "#"
       },
       {
         "name": "Muller et Louis",
-        "revenues": 8714000000,
+        "revenue": 8714000000,
         "sharePercentage": 67.6,
         "sourceLink": "#"
       }
@@ -847,31 +847,31 @@
     "company": [
       {
         "name": "Barbier et Carpentier",
-        "revenues": 12275000000,
+        "revenue": 12275000000,
         "sharePercentage": 39.9,
         "sourceLink": "#"
       },
       {
         "name": "Leclercq et Dufour",
-        "revenues": 7431000000,
+        "revenue": 7431000000,
         "sharePercentage": 5.1,
         "sourceLink": "#"
       },
       {
         "name": "Brun et Lemaire",
-        "revenues": 13734000000,
+        "revenue": 13734000000,
         "sharePercentage": 46,
         "sourceLink": "#"
       },
       {
         "name": "Charpentier GIE",
-        "revenues": 17702000000,
+        "revenue": 17702000000,
         "sharePercentage": 77,
         "sourceLink": "#"
       },
       {
         "name": "Carre SCOP",
-        "revenues": 15174000000,
+        "revenue": 15174000000,
         "sharePercentage": 52.4,
         "sourceLink": "#"
       }
@@ -888,25 +888,25 @@
     "company": [
       {
         "name": "Masson SCS",
-        "revenues": 17004000000,
+        "revenue": 17004000000,
         "sharePercentage": 81.4,
         "sourceLink": "#"
       },
       {
         "name": "Arnaud GIE",
-        "revenues": 14848000000,
+        "revenue": 14848000000,
         "sharePercentage": 8.3,
         "sourceLink": "#"
       },
       {
         "name": "Fontaine EI",
-        "revenues": 17474000000,
+        "revenue": 17474000000,
         "sharePercentage": 94.7,
         "sourceLink": "#"
       },
       {
         "name": "Masson et Garcia",
-        "revenues": 456000000,
+        "revenue": 456000000,
         "sharePercentage": 18.3,
         "sourceLink": "#"
       }
@@ -923,7 +923,7 @@
     "company": [
       {
         "name": "Berger SCA",
-        "revenues": 19736000000,
+        "revenue": 19736000000,
         "sharePercentage": 7.6,
         "sourceLink": "#"
       }
@@ -940,19 +940,19 @@
     "company": [
       {
         "name": "Martin et Brunet",
-        "revenues": 15443000000,
+        "revenue": 15443000000,
         "sharePercentage": 90.2,
         "sourceLink": "#"
       },
       {
         "name": "Remy SARL",
-        "revenues": 11678000000,
+        "revenue": 11678000000,
         "sharePercentage": 63.4,
         "sourceLink": "#"
       },
       {
         "name": "Faure et Dupont",
-        "revenues": 2277000000,
+        "revenue": 2277000000,
         "sharePercentage": 20.5,
         "sourceLink": "#"
       }
@@ -969,7 +969,7 @@
     "company": [
       {
         "name": "Fabre SA",
-        "revenues": 9085000000,
+        "revenue": 9085000000,
         "sharePercentage": 25.6,
         "sourceLink": "#"
       }
@@ -986,19 +986,19 @@
     "company": [
       {
         "name": "Nicolas GIE",
-        "revenues": 14476000000,
+        "revenue": 14476000000,
         "sharePercentage": 5.4,
         "sourceLink": "#"
       },
       {
         "name": "Fontaine et Fleury",
-        "revenues": 14784000000,
+        "revenue": 14784000000,
         "sharePercentage": 22.5,
         "sourceLink": "#"
       },
       {
         "name": "Caron SNC",
-        "revenues": 18242000000,
+        "revenue": 18242000000,
         "sharePercentage": 39.2,
         "sourceLink": "#"
       }
@@ -1015,13 +1015,13 @@
     "company": [
       {
         "name": "Gerard SEM",
-        "revenues": 14004000000,
+        "revenue": 14004000000,
         "sharePercentage": 36.6,
         "sourceLink": "#"
       },
       {
         "name": "Gauthier et Louis",
-        "revenues": 8653000000,
+        "revenue": 8653000000,
         "sharePercentage": 6.6,
         "sourceLink": "#"
       }
@@ -1038,13 +1038,13 @@
     "company": [
       {
         "name": "David SASU",
-        "revenues": 3498000000,
+        "revenue": 3498000000,
         "sharePercentage": 79.7,
         "sourceLink": "#"
       },
       {
         "name": "Lopez et Pons",
-        "revenues": 16616000000,
+        "revenue": 16616000000,
         "sharePercentage": 85.8,
         "sourceLink": "#"
       }
@@ -1061,7 +1061,7 @@
     "company": [
       {
         "name": "Lopez SA",
-        "revenues": 2007000000,
+        "revenue": 2007000000,
         "sharePercentage": 88.9,
         "sourceLink": "#"
       }
@@ -1078,19 +1078,19 @@
     "company": [
       {
         "name": "Henry SASU",
-        "revenues": 10700000000,
+        "revenue": 10700000000,
         "sharePercentage": 55.7,
         "sourceLink": "#"
       },
       {
         "name": "Paris et Poirier",
-        "revenues": 5567000000,
+        "revenue": 5567000000,
         "sharePercentage": 74.4,
         "sourceLink": "#"
       },
       {
         "name": "Rodriguez SCOP",
-        "revenues": 18914000000,
+        "revenue": 18914000000,
         "sharePercentage": 69.4,
         "sourceLink": "#"
       }
@@ -1107,19 +1107,19 @@
     "company": [
       {
         "name": "Roy GIE",
-        "revenues": 9271000000,
+        "revenue": 9271000000,
         "sharePercentage": 9.3,
         "sourceLink": "#"
       },
       {
         "name": "Joly et Dupuy",
-        "revenues": 18209000000,
+        "revenue": 18209000000,
         "sharePercentage": 37.7,
         "sourceLink": "#"
       },
       {
         "name": "Blanc SASU",
-        "revenues": 1572000000,
+        "revenue": 1572000000,
         "sharePercentage": 73.5,
         "sourceLink": "#"
       }
@@ -1136,25 +1136,25 @@
     "company": [
       {
         "name": "Rodriguez SCS",
-        "revenues": 9353000000,
+        "revenue": 9353000000,
         "sharePercentage": 10.9,
         "sourceLink": "#"
       },
       {
         "name": "Jacquet et Lacroix",
-        "revenues": 17171000000,
+        "revenue": 17171000000,
         "sharePercentage": 46.4,
         "sourceLink": "#"
       },
       {
         "name": "Roy SCS",
-        "revenues": 11026000000,
+        "revenue": 11026000000,
         "sharePercentage": 56.7,
         "sourceLink": "#"
       },
       {
         "name": "Guyot SASU",
-        "revenues": 16141000000,
+        "revenue": 16141000000,
         "sharePercentage": 31.9,
         "sourceLink": "#"
       }
@@ -1171,19 +1171,19 @@
     "company": [
       {
         "name": "Lefevre et Dumas",
-        "revenues": 9036000000,
+        "revenue": 9036000000,
         "sharePercentage": 23.3,
         "sourceLink": "#"
       },
       {
         "name": "Dumas et Gaillard",
-        "revenues": 16979000000,
+        "revenue": 16979000000,
         "sharePercentage": 55.9,
         "sourceLink": "#"
       },
       {
         "name": "Lemaire SCA",
-        "revenues": 19299000000,
+        "revenue": 19299000000,
         "sharePercentage": 66.8,
         "sourceLink": "#"
       }
@@ -1200,25 +1200,25 @@
     "company": [
       {
         "name": "Sanchez et Nicolas",
-        "revenues": 8069000000,
+        "revenue": 8069000000,
         "sharePercentage": 77.7,
         "sourceLink": "#"
       },
       {
         "name": "Schmitt et Aubry",
-        "revenues": 9405000000,
+        "revenue": 9405000000,
         "sharePercentage": 33.3,
         "sourceLink": "#"
       },
       {
         "name": "Roux et Barre",
-        "revenues": 16234000000,
+        "revenue": 16234000000,
         "sharePercentage": 53,
         "sourceLink": "#"
       },
       {
         "name": "Remy SNC",
-        "revenues": 821000000,
+        "revenue": 821000000,
         "sharePercentage": 23.5,
         "sourceLink": "#"
       }
@@ -1235,13 +1235,13 @@
     "company": [
       {
         "name": "Benoit SNC",
-        "revenues": 4550000000,
+        "revenue": 4550000000,
         "sharePercentage": 64.9,
         "sourceLink": "#"
       },
       {
         "name": "Laine SCS",
-        "revenues": 16591000000,
+        "revenue": 16591000000,
         "sharePercentage": 84.6,
         "sourceLink": "#"
       }
@@ -1258,31 +1258,31 @@
     "company": [
       {
         "name": "Masson et Brun",
-        "revenues": 9369000000,
+        "revenue": 9369000000,
         "sharePercentage": 70.8,
         "sourceLink": "#"
       },
       {
         "name": "Gautier SNC",
-        "revenues": 18378000000,
+        "revenue": 18378000000,
         "sharePercentage": 22.9,
         "sourceLink": "#"
       },
       {
         "name": "Berger EURL",
-        "revenues": 1746000000,
+        "revenue": 1746000000,
         "sharePercentage": 17.1,
         "sourceLink": "#"
       },
       {
         "name": "Robin SCS",
-        "revenues": 461000000,
+        "revenue": 461000000,
         "sharePercentage": 27.6,
         "sourceLink": "#"
       },
       {
         "name": "Barre SARL",
-        "revenues": 11593000000,
+        "revenue": 11593000000,
         "sharePercentage": 72.2,
         "sourceLink": "#"
       }
@@ -1299,19 +1299,19 @@
     "company": [
       {
         "name": "Gonzalez GIE",
-        "revenues": 1740000000,
+        "revenue": 1740000000,
         "sharePercentage": 76.4,
         "sourceLink": "#"
       },
       {
         "name": "Bertrand SCOP",
-        "revenues": 16833000000,
+        "revenue": 16833000000,
         "sharePercentage": 91.2,
         "sourceLink": "#"
       },
       {
         "name": "Olivier EURL",
-        "revenues": 13214000000,
+        "revenue": 13214000000,
         "sharePercentage": 53.2,
         "sourceLink": "#"
       }
@@ -1328,7 +1328,7 @@
     "company": [
       {
         "name": "Aubert et Brunet",
-        "revenues": 18535000000,
+        "revenue": 18535000000,
         "sharePercentage": 24.9,
         "sourceLink": "#"
       }
@@ -1345,19 +1345,19 @@
     "company": [
       {
         "name": "Girard et Robin",
-        "revenues": 19403000000,
+        "revenue": 19403000000,
         "sharePercentage": 40.3,
         "sourceLink": "#"
       },
       {
         "name": "Marchand et Lefevre",
-        "revenues": 18835000000,
+        "revenue": 18835000000,
         "sharePercentage": 76.2,
         "sourceLink": "#"
       },
       {
         "name": "Marty et Joly",
-        "revenues": 9136000000,
+        "revenue": 9136000000,
         "sharePercentage": 7,
         "sourceLink": "#"
       }
@@ -1374,13 +1374,13 @@
     "company": [
       {
         "name": "Simon et Colin",
-        "revenues": 15040000000,
+        "revenue": 15040000000,
         "sharePercentage": 28.4,
         "sourceLink": "#"
       },
       {
         "name": "Huet SASU",
-        "revenues": 8712000000,
+        "revenue": 8712000000,
         "sharePercentage": 18.6,
         "sourceLink": "#"
       }
@@ -1397,19 +1397,19 @@
     "company": [
       {
         "name": "Charpentier et Lefebvre",
-        "revenues": 1969000000,
+        "revenue": 1969000000,
         "sharePercentage": 78.2,
         "sourceLink": "#"
       },
       {
         "name": "Lambert et Fournier",
-        "revenues": 14820000000,
+        "revenue": 14820000000,
         "sharePercentage": 43.1,
         "sourceLink": "#"
       },
       {
         "name": "Schmitt SNC",
-        "revenues": 7009000000,
+        "revenue": 7009000000,
         "sharePercentage": 61.1,
         "sourceLink": "#"
       }
@@ -1426,25 +1426,25 @@
     "company": [
       {
         "name": "Gerard et Moulin",
-        "revenues": 18538000000,
+        "revenue": 18538000000,
         "sharePercentage": 62,
         "sourceLink": "#"
       },
       {
         "name": "Arnaud SA",
-        "revenues": 8833000000,
+        "revenue": 8833000000,
         "sharePercentage": 67.3,
         "sourceLink": "#"
       },
       {
         "name": "Marchal et Nicolas",
-        "revenues": 751000000,
+        "revenue": 751000000,
         "sharePercentage": 81.7,
         "sourceLink": "#"
       },
       {
         "name": "Giraud SCS",
-        "revenues": 1926000000,
+        "revenue": 1926000000,
         "sharePercentage": 74.8,
         "sourceLink": "#"
       }
@@ -1461,31 +1461,31 @@
     "company": [
       {
         "name": "Guillot SNC",
-        "revenues": 17571000000,
+        "revenue": 17571000000,
         "sharePercentage": 27.9,
         "sourceLink": "#"
       },
       {
         "name": "Bertrand SCOP",
-        "revenues": 16309000000,
+        "revenue": 16309000000,
         "sharePercentage": 39.1,
         "sourceLink": "#"
       },
       {
         "name": "Berger et Jacquet",
-        "revenues": 9652000000,
+        "revenue": 9652000000,
         "sharePercentage": 17.4,
         "sourceLink": "#"
       },
       {
         "name": "Cousin EURL",
-        "revenues": 15212000000,
+        "revenue": 15212000000,
         "sharePercentage": 96.6,
         "sourceLink": "#"
       },
       {
         "name": "Maillard SCA",
-        "revenues": 19332000000,
+        "revenue": 19332000000,
         "sharePercentage": 16.7,
         "sourceLink": "#"
       }
@@ -1502,7 +1502,7 @@
     "company": [
       {
         "name": "Fernandez et Riviere",
-        "revenues": 1840000000,
+        "revenue": 1840000000,
         "sharePercentage": 21.1,
         "sourceLink": "#"
       }

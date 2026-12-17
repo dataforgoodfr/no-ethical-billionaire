@@ -11,11 +11,7 @@ interface ButtonProps {
 
 export function Button({ children, onClick, variant = 'primary', fullWidth = false }: ButtonProps) {
   return (
-    <button
-      type="button"
-      onClick={onClick}
-      className={`${fullWidth ? 'w-full' : ''} ${getButtonClasses(variant)}`}
-    >
+    <button type="button" onClick={onClick} className={getButtonClasses(variant, { fullWidth })}>
       {children}
     </button>
   )

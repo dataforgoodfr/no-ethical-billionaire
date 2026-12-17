@@ -7,11 +7,12 @@ interface ButtonLinkProps {
   to: string
   children: ReactNode
   variant?: ButtonVariant
+  fullWidth?: boolean
 }
 
-export function ButtonLink({ to, children, variant = 'primary' }: ButtonLinkProps) {
+export function ButtonLink({ to, children, variant = 'primary', fullWidth = false }: ButtonLinkProps) {
   return (
-    <Link to={to} className={`self-center ${getButtonClasses(variant)}`}>
+    <Link to={to} className={getButtonClasses(variant, { fullWidth })}>
       {children}
     </Link>
   )

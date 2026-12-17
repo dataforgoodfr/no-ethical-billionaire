@@ -22,7 +22,7 @@ export default function BillionaireDetailPage() {
       ) : (
         <>
           <PageHeading>Milliardaire introuvable</PageHeading>
-          <p className="mt-4">Cette fiche n’existe pas ou a été supprimée.</p>
+          <p className="mt-4">Cette fiche n’existe pas.</p>
         </>
       )}
     </>
