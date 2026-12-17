@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   pre-commit:
-    uses: dataforgoodfr/d4g-ci/.github/workflows/ci-pre-commit.yml@1d65bf6f696c4fd1f05b0a065c8828a025e7f602 # v0.1.0
+    uses: dataforgoodfr/d4g-ci/.github/workflows/ci-pre-commit.yml@78c8a2f1d7d00b899e5102919668aa4a00b93543 # v0.2.0
 
   backend:
     uses: dataforgoodfr/d4g-ci/.github/workflows/ci-python.yml@1d65bf6f696c4fd1f05b0a065c8828a025e7f602 # v0.1.0
