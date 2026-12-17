@@ -6,6 +6,4 @@ export interface Billionaire {
   wealthCategory: string
   // In billions of euros
   wealth: number
-  // TODO: replace with a company type (name, logo…)
-  company: string[]
 }

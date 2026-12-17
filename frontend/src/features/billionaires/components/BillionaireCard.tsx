@@ -1,14 +1,13 @@
 import { formatWealth } from '../../../utils/formatWealth'
 import { PLACEHOLDER_PORTRAIT } from '../../../utils/placeholderPortrait'
 import type { Billionaire } from '../types'
-import { CompanyBadges } from './CompanyBadges'
 
 interface BillionaireCardProps {
   billionaire: Billionaire
 }
 
 export function BillionaireCard({ billionaire }: BillionaireCardProps) {
-  const { rank, name, wealthCategory, wealth, company } = billionaire
+  const { rank, name, wealthCategory, wealth } = billionaire
 
   return (
     <li className="flex items-center gap-2 bg-white px-2 py-5">
@@ -30,7 +29,6 @@ export function BillionaireCard({ billionaire }: BillionaireCardProps) {
         <h2 className="text-sm leading-tight font-semibold text-gray-900">{name}</h2>
         <p className="text-xs leading-none text-gray-900">{formatWealth(wealth)}</p>
       </div>
-      <CompanyBadges companies={company} />
     </li>
   )
 }

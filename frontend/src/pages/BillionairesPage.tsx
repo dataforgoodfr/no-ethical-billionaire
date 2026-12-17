@@ -5,7 +5,7 @@ import { BILLIONAIRES } from '../features/billionaires/mockBillionaires'
 export default function BillionairesPage() {
   return (
     <>
-      <PageHeading>Tous les milliardaires français</PageHeading>
+      <PageHeading>Les milliardaires</PageHeading>
       <BillionaireList billionaires={BILLIONAIRES} />
     </>
   )
