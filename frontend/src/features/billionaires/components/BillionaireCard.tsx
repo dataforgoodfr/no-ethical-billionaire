@@ -25,7 +25,9 @@ export function BillionaireCard({ billionaire }: BillionaireCardProps) {
         className="size-12 shrink-0 rounded-full"
       />
       <div className="flex min-w-0 flex-1 flex-col gap-1 wrap-break-word">
-        <p className="text-2xs leading-none font-medium text-gray-600 uppercase">{wealthCategory}</p>
+        <p className="text-2xs leading-none font-medium text-gray-600 uppercase">
+          {wealthCategory}
+        </p>
         <h2 className="text-sm leading-tight font-semibold text-gray-900">{name}</h2>
         <p className="text-xs leading-none text-gray-900">{formatWealth(wealth)}</p>
       </div>
