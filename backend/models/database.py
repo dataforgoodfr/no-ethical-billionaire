@@ -7,9 +7,11 @@ from sqlalchemy.orm import DeclarativeBase, Mapped, backref, mapped_column, rela
 class Base(DeclarativeBase):
     pass
 
+
 class Origin(enum.Enum):
     inherited = 1
     self_made = 2
+
 
 class Family(Base):
     __tablename__ = "family"
@@ -18,6 +20,7 @@ class Family(Base):
     origin: Mapped[Origin] = mapped_column(Enum(Origin))
     enterprises = relationship("Enterprise", backref=backref("family"))
     goods = relationship("Good", backref=backref("family"))
+
 
 class Enterprise(Base):
     __tablename__ = "enterprise"
@@ -28,8 +31,9 @@ class Enterprise(Base):
     goods = relationship("Good", backref=backref("enterprise"))
     impacts = relationship("Impact", backref=backref("enterprise"))
 
+
 # Optional
-#   Beaucoup d'Optional dans les classes suivantes 
+#   Beaucoup d'Optional dans les classes suivantes
 #   Pas assez de données pour savoir ce qui est vraiment optionel
 #   Cela permet de ne pas bloquer un init de table à partir d'une source en construction
 # TODO revoir cette table quand on aura un peu de data disponible
@@ -43,6 +47,7 @@ class Good(Base):
     location: Mapped[str | None]
     effects: Mapped[str | None]
     impacts = relationship("Impact", backref=backref("good"))
+
 
 # TODO revoir cette table quand on aura un peu de data disponible
 class Impact(Base):
