@@ -1,10 +1,8 @@
-from typing import Optional
 import enum
-from sqlalchemy import ForeignKey
-from sqlalchemy import Enum
-from sqlalchemy.orm import DeclarativeBase, backref, relationship
-from sqlalchemy.orm import Mapped
-from sqlalchemy.orm import mapped_column
+
+from sqlalchemy import Enum, ForeignKey
+from sqlalchemy.orm import DeclarativeBase, Mapped, backref, mapped_column, relationship
+
 
 class Base(DeclarativeBase):
     pass
@@ -39,20 +37,20 @@ class Good(Base):
     __tablename__ = "good"
     name: Mapped[str] = mapped_column(primary_key=True)
     family: Mapped[str] = mapped_column(ForeignKey("family.name"))
-    entreprise: Mapped[Optional[str]] = mapped_column(ForeignKey("enterprise.name"))
-    type: Mapped[Optional[str]]
-    industry: Mapped[Optional[str]]
-    location: Mapped[Optional[str]]
-    effects: Mapped[Optional[str]]
+    entreprise: Mapped[str | None] = mapped_column(ForeignKey("enterprise.name"))
+    type: Mapped[str | None]
+    industry: Mapped[str | None]
+    location: Mapped[str | None]
+    effects: Mapped[str | None]
     impacts = relationship("Impact", backref=backref("good"))
 
 # TODO revoir cette table quand on aura un peu de data disponible
 class Impact(Base):
     __tablename__ = "impact"
     name: Mapped[str] = mapped_column(primary_key=True)
-    entreprise: Mapped[Optional[str]] = mapped_column(ForeignKey("enterprise.name"))
+    entreprise: Mapped[str | None] = mapped_column(ForeignKey("enterprise.name"))
     good: Mapped[str] = mapped_column(ForeignKey("good.name"))
-    type: Mapped[Optional[str]]
-    criteria: Mapped[Optional[str]]
-    sub_criteria: Mapped[Optional[str]]
-    indicator: Mapped[Optional[str]]
+    type: Mapped[str | None]
+    criteria: Mapped[str | None]
+    sub_criteria: Mapped[str | None]
+    indicator: Mapped[str | None]
