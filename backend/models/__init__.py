@@ -2,6 +2,6 @@
 Database models definition
 """
 
-from .database import Family, Enterprise, Goods, Impacts
+from .database import Base, Family, Enterprise, Good, Impact
 
-__all__ = ("Family", "Enterprise", "Goods", "Impacts")
+__all__ = ("Base", "Family", "Enterprise", "Good", "Impact")
