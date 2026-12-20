@@ -17,7 +17,7 @@ export interface Billionaire {
   wealth: number
   // ISO 8601 date (YYYY-MM-DD)
   birthDate: string
-  company: Company[]
+  companies: Company[]
   // TODO: field name to confirm (life story, shown in full on the detail page)
   biography: string
 }

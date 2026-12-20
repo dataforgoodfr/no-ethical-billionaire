@@ -11,7 +11,7 @@ interface BillionaireDetailProps {
 }
 
 export function BillionaireDetail({ billionaire }: BillionaireDetailProps) {
-  const { name, wealth, birthDate, company, biography } = billionaire
+  const { name, wealth, birthDate, companies, biography } = billionaire
 
   return (
     <div className="flex flex-col items-center gap-4 text-center">
@@ -30,11 +30,11 @@ export function BillionaireDetail({ billionaire }: BillionaireDetailProps) {
       <dl className="flex w-full flex-wrap justify-around gap-x-4 gap-y-2">
         <Stat label="Âge" value={String(getAge(birthDate))} />
         <Stat label="Fortune" value={formatWealth(wealth)} />
-        <Stat label="Entreprises" value={String(company.length)} />
+        <Stat label="Entreprises" value={String(companies.length)} />
       </dl>
       <ShareButton />
       <p className="text-justify">{biography}</p>
-      <BillionaireTabs companies={company} />
+      <BillionaireTabs companies={companies} />
     </div>
   )
 }

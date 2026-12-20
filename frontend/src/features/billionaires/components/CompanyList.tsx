@@ -43,7 +43,9 @@ export function CompanyList({ companies }: CompanyListProps) {
             rel="noreferrer"
             className="mt-auto inline-flex min-h-11 items-center underline focus-visible:outline-2 focus-visible:outline-gray-900"
           >
-            Source<span className="sr-only"> (nouvel onglet)</span>
+            Source
+            {/* TODO: update the accessible label once the source is known (e.g. "Source : Les Echos") */}
+            <span className="sr-only"> (nouvel onglet)</span>
           </a>
         </li>
       ))}
