@@ -1,7 +1,7 @@
 import enum
 
 from sqlalchemy import Enum, ForeignKey
-from sqlalchemy.orm import DeclarativeBase, Mapped, backref, mapped_column, relationship
+from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column
 
 
 class Base(DeclarativeBase):
@@ -18,8 +18,6 @@ class Family(Base):
     name: Mapped[str] = mapped_column(primary_key=True)
     amount: Mapped[float]
     origin: Mapped[Origin] = mapped_column(Enum(Origin))
-    enterprises = relationship("Enterprise", backref=backref("family"))
-    goods = relationship("Good", backref=backref("family"))
 
 
 class Enterprise(Base):
@@ -27,9 +25,7 @@ class Enterprise(Base):
     name: Mapped[str] = mapped_column(primary_key=True)
     industry: Mapped[str]
     shares: Mapped[float]
-    family = mapped_column(ForeignKey("family.name"))
-    goods = relationship("Good", backref=backref("enterprise"))
-    impacts = relationship("Impact", backref=backref("enterprise"))
+    family_name = mapped_column(ForeignKey("family.name"))
 
 
 # Optional
@@ -40,13 +36,12 @@ class Enterprise(Base):
 class Good(Base):
     __tablename__ = "good"
     name: Mapped[str] = mapped_column(primary_key=True)
-    family: Mapped[str] = mapped_column(ForeignKey("family.name"))
-    entreprise: Mapped[str | None] = mapped_column(ForeignKey("enterprise.name"))
+    family_name: Mapped[str | None] = mapped_column(ForeignKey("family.name"))
+    entreprise_name: Mapped[str | None] = mapped_column(ForeignKey("enterprise.name"))
     type: Mapped[str | None]
     industry: Mapped[str | None]
     location: Mapped[str | None]
     effects: Mapped[str | None]
-    impacts = relationship("Impact", backref=backref("good"))
 
 
 # TODO revoir cette table quand on aura un peu de data disponible
@@ -54,7 +49,7 @@ class Impact(Base):
     __tablename__ = "impact"
     name: Mapped[str] = mapped_column(primary_key=True)
     entreprise: Mapped[str | None] = mapped_column(ForeignKey("enterprise.name"))
-    good: Mapped[str] = mapped_column(ForeignKey("good.name"))
+    good_name: Mapped[str | None] = mapped_column(ForeignKey("good.name"))
     type: Mapped[str | None]
     criteria: Mapped[str | None]
     sub_criteria: Mapped[str | None]
