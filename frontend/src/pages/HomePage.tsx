@@ -8,7 +8,8 @@ export function HomePage() {
       <p className="text-lg text-gray-700">
         Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
         labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
-        laboris nisi ut aliquip ex ea commodo consequat. Ut enim ad minim veniam.
+        laboris nisi ut aliquip ex ea commodo consequat. Ut enim ad minim veniam, quis nostrud
+        exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
       </p>
       <ButtonLink to="/nos-actions">Découvrir notre action</ButtonLink>
       <p className="text-lg text-gray-700">
