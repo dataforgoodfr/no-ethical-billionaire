@@ -48,6 +48,21 @@ jobs:
       - run: npm run build --if-present
       #- run: npm test -- --coverage
 
+  deploy-frontend-staging:
+    needs: [pre-commit, frontend]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/staging'
+    uses: ./.github/workflows/cd-frontend.yml
+    with:
+      environment: staging
+    secrets: inherit
+
+  deploy-frontend-prod:
+    needs: [pre-commit, frontend]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    uses: ./.github/workflows/cd-frontend.yml
+    with:
+      environment: production
+    secrets: inherit
   # docker:
   # uses: dataforgoodfr/d4g-ci/.github/workflows/ci-docker.yml@1d65bf6f696c4fd1f05b0a065c8828a025e7f602 # v0.1.0
   # with:

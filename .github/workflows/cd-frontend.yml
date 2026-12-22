@@ -1,24 +1,22 @@
 name: CD-Frontend
 
 on:
-  workflow_run:
-    workflows: ["CI"]
-    types:
-      - completed
-    branches:
-      - develop
+  workflow_call:
+    inputs:
+      environment:
+        description: "Target GitHub Environment (staging or production)"
+        required: true
+        type: string
 
 jobs:
-  deploy-staging:
-    # Only run if the CI workflow succeeded and current branch is staging
-    if: github.event.workflow_run.conclusion == 'success' && github.ref == 'refs/heads/staging'
+  deploy:
     runs-on: ubuntu-latest
+    environment: ${{ inputs.environment }}
     steps:
-      - name: Checkout the exact commit that passed CI
-        uses: actions/checkout@v4
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
-          ref: ${{ github.event.workflow_run.head_sha }}
-          fetch-depth: 0
+          fetch-depth: 0 # Required so Git can push full history to Clever Cloud
 
       - name: Check if frontend files changed
         id: check-changes
@@ -31,39 +29,9 @@ jobs:
 
       - name: Deploy Frontend to Clever Cloud
         if: steps.check-changes.outputs.changed == 'true'
-        uses: 47ng/actions-clever-cloud@v2.3.0
+        uses: 47ng/actions-clever-cloud@f496297399b2351f4459d10f556e1c4eff2566b7
         with:
-          appID: ${{ secrets.CLEVER_FRONTEND_DEV_APP_ID }}
-          force: true
-        env:
-          CLEVER_TOKEN: ${{ secrets.CLEVER_TOKEN }}
-          CLEVER_SECRET: ${{ secrets.CLEVER_SECRET }}
-
-  deploy-production:
-    # Only run if the CI workflow succeeded and current branch is main
-    if: github.event.workflow_run.conclusion == 'success' && github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout the exact commit that passed CI
-        uses: actions/checkout@v4
-        with:
-          ref: ${{ github.event.workflow_run.head_sha }}
-          fetch-depth: 0
-
-      - name: Check if frontend files changed
-        id: check-changes
-        run: |
-          if git diff --name-only HEAD~1 HEAD | grep -q "^frontend/"; then
-            echo "changed=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "changed=false" >> "$GITHUB_OUTPUT"
-          fi
-
-      - name: Deploy Frontend to Clever Cloud
-        if: steps.check-changes.outputs.changed == 'true'
-        uses: 47ng/actions-clever-cloud@v2.3.0
-        with:
-          appID: ${{ secrets.CLEVER_FRONTEND_DEV_APP_ID }}
+          appID: ${{ secrets.CLEVER_FRONTEND_APP_ID }}
           force: true
         env:
           CLEVER_TOKEN: ${{ secrets.CLEVER_TOKEN }}
