@@ -1,35 +1,97 @@
-# Template DataForGood
+# No Ethical Billionaire
 
-This file will become your README and also the index of your
-documentation.
+Un projet mono repo contenant un sous projet backend, un sous projet fontend et un sous projet devops.
 
-# Contributing
+# Contribuer
 
+## Récupérer le projet
 
-## Installation
+- Installez Github: [Installation de Github Desktop](#installation-de-github-desktop)
+  https://docs.github.com/en/desktop/installing-and-authenticating-to-github-desktop/installing-github-desktop
 
-- [Installation de Python](#installation-de-python)
+- Récupérez le code source: [Cloner le dépôt Github](#clone-github)
+  https://github.com/dataforgoodfr/no-ethical-billionaire
 
-Ce projet utilise [uv](https://docs.astral.sh/uv/) pour la gestion des dépendances Python. Il est préréquis pour l'installation de ce projet.
+## Développer côté backend
 
-Une fois installé, il suffit de lancer la commande suivante pour installer la version de Python adéquate, créer un environnement virtuel et installer les dépendances du projet.
+- Vérifiez l'installation de python: [Installation de Python](#installation-de-python)
+
+Le backend utilise [uv](https://docs.astral.sh/uv/) pour la gestion des dépendances Python. Il est préréquis pour son installation.
+
+Une fois installé, il suffit de lancer les commandes suivantes pour installer la version de Python adéquate, créer un environnement virtuel et installer les dépendances du projet.
 
 ```bash
+cd backend
 uv sync
 ```
 
-A l'usage, si vous utilisez VSCode, l'environnement virtuel sera automatiquement activé lorsque vous ouvrirez le projet. Sinon, il suffit de l'activer manuellement avec la commande suivante :
+- Rassurez-vous que Tox, utilisé pour l'exécution des tests est bien installé:
+  - À partir du dossier source du projet:
+
+  ```bash
+  	uv add --project backend --dev tox tox-uv
+  ```
+
+  - À partir du dossier backend:
+
+  ```bash
+  	uv add --dev tox tox-uv
+  ```
+
+Si vous utilisez VSCode, l'environnement virtuel du backend sera automatiquement activé lorsque vous ouvrirez le projet. Sinon, il suffit de l'activer manuellement avec la commande suivante :
 
 ```bash
-source .venv/bin/activate
+source backend/.venv/bin/activate
 ```
 
-Ou alors, utilisez la commande `uv run ...` (au lieu de `python ...`) pour lancer un script Python. Par exemple:
+<!--Ou alors, utilisez la commande `uv run ...` (au lieu de `python ...`) pour lancer un script Python. Par exemple:
 
 ```bash
 uv run pipelines/run.py run build_database
 ```
+-->
 
+## Développer côté frontend
+
+- Vérifiez la version de Node: Rassurez d'avoir au moins la version 22.19 de Nodejs:
+
+```bash
+node -v
+```
+
+ou
+
+```bash
+nvm list
+```
+
+- Installez les dépendences:
+
+```bash
+cd frontend
+npm install
+```
+
+- Lancez le projet frontend:
+
+```bash
+cd frontend
+npm run dev
+```
+
+- Avant de pousser : Une fois votre code frontend finalisé, exécuter la commande suivante depuis le dossier racine du projet:
+
+```bash
+./devops/frontend/validate.sh
+```
+
+Cette commande vérifie que votre code sera fonctionnel dans l'environnement de production et donc ne cassera pas ce qui marche déjà côté frontend en production.
+
+# Bonnes pratiques
+
+- Pour tout développement, créez votre branche à partir de la dernière mise à jour de la branche main,
+- Une fois votre code finalisé, poussez votre branche et créez une pull request vers la branche main.
+<!--
 
 ## Lancer les precommit-hook localement
 
@@ -40,3 +102,5 @@ uv run pipelines/run.py run build_database
 ## Utiliser Tox pour tester votre code
 
     tox -vv
+
+-->
