@@ -2,6 +2,25 @@
 
 Un projet mono repo contenant un sous projet backend, un sous projet fontend et un sous projet devops.
 
+# Quick start
+
+## Installation
+
+- npm
+- [uv](https://docs.astral.sh/uv/)
+- (optionnel : Docker)
+
+# Run
+
+Pour lancer le front et le backend ensemble, et les tester:
+
+- En local : `make run-local`
+- Les images Docker: `make run-docker`
+
+Et ensuite, pour accéder :
+- au front : http://127.0.0.1:8080/
+- au back : http://127.0.0.1:8000/health
+
 # Contribuer
 
 ## Récupérer le projet
