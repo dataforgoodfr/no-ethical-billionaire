@@ -1,0 +1,28 @@
+openapi: 3.1.0
+info:
+  title: No Ethical Billionaire API
+  description: API du projet No Ethical Billionaire
+  version: 0.1.0
+paths:
+  /health:
+    get:
+      tags:
+      - health
+      summary: Health endpoint
+      operationId: get_health
+      responses:
+        '200':
+          description: Service is healthy
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                  - status
+                properties:
+                  status:
+                    type: string
+                    enum:
+                      - ok
+              example:
+                status: ok
