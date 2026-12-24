@@ -48,16 +48,47 @@ jobs:
       - run: npm run build --if-present
       #- run: npm test -- --coverage
 
-  # docker:
-    # uses: dataforgoodfr/d4g-ci/.github/workflows/ci-docker.yml@1d65bf6f696c4fd1f05b0a065c8828a025e7f602 # v0.1.0
-    # with:
-      # healthcheck-path: /api/health
-      # context: devops
+  deploy-frontend-staging:
+    needs: [pre-commit, backend, frontend]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    uses: ./.github/workflows/cd-frontend.yml
+    with:
+      environment: staging
+      ref: ${{ github.sha }}
+    secrets: inherit
 
-  # deploy:
-    # needs: [pre-commit, backend, frontend, docker]
-    # if: github.event_name == 'push' && vars.DEPLOY == 'true'
-    # uses: dataforgoodfr/d4g-ci/.github/workflows/cd-clever-cloud.yml@1d65bf6f696c4fd1f05b0a065c8828a025e7f602 # v0.1.0
-    # with:
-      # environment: prod
-    # secrets: inherit
+  deploy-frontend-prod:
+    needs: [release-please]
+    if: needs.release-please.outputs.release_created == 'true'
+    uses: ./.github/workflows/cd-frontend.yml
+    with:
+      environment: production
+      ref: ${{ needs.release-please.outputs.tag_name }}
+    secrets: inherit
+
+    # TODO: add deploy-backend-staging and deploy-backend-prod
+
+  # Opens or updates the release PR, or creates the release tag when that PR is merged.
+  release-please:
+    needs: [pre-commit, backend, frontend]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    outputs:
+      release_created: ${{ steps.release.outputs.release_created }}
+      tag_name: ${{ steps.release.outputs.tag_name }}
+    steps:
+      - uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
+        id: app-token
+        with:
+          app-id: ${{ secrets.RELEASE_PLEASE_APP_ID }}
+          private-key: ${{ secrets.RELEASE_PLEASE_PRIVATE_KEY }}
+          permission-contents: write
+          permission-pull-requests: write
+
+      - uses: googleapis/release-please-action@27f1e904f8f8f51ba798e71484ab92895a74d0dc # v5.0.4
+        id: release
+        with:
+          token: ${{ steps.app-token.outputs.token }}

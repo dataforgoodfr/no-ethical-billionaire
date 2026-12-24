@@ -1205,7 +1205,7 @@ wheels = [
 ]
 
 [[package]]
-name = "no-ethical-billionaire"
+name = "no-ethical-billionaires"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [

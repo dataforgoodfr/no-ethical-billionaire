@@ -1,0 +1,33 @@
+name: PR title
+
+on:
+  pull_request_target:
+    types: [opened, edited, reopened]
+
+permissions:
+  pull-requests: write
+
+jobs:
+  normalize:
+    if: ${{ !startsWith(github.event.pull_request.head.ref, 'release-please--branches--') }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+        with:
+          script: |
+            const title = context.payload.pull_request.title.trim();
+            const match = title.match(/^(feat|fix|perf|revert)(\([^)]+\))?(!)?:\s*(.+)$/i);
+            const breaking = /^[^:]+!:\s/.test(title) ? '!' : '';
+
+            const normalized = match
+              ? `${match[1].toLowerCase()}${match[2] ?? ''}${match[3] ?? ''}: ${match[4].trim()}`
+              : `fix${breaking}: ${title}`;
+
+            if (normalized !== title) {
+              await github.rest.pulls.update({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                pull_number: context.payload.pull_request.number,
+                title: normalized,
+              });
+            }
