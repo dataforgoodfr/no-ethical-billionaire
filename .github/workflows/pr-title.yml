@@ -1,7 +1,7 @@
 name: PR title
 
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, edited, reopened]
 
 permissions:
@@ -9,19 +9,22 @@ permissions:
 
 jobs:
   normalize:
-    if: ${{ !startsWith(github.event.pull_request.head.ref, 'release-please--branches--') }}
+    if: >-
+      !startsWith(github.event.pull_request.head.ref, 'release-please--branches--') &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.event.pull_request.user.login != 'dependabot[bot]'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         with:
           script: |
             const title = context.payload.pull_request.title.trim();
-            const match = title.match(/^(feat|fix|perf|revert)(\([^)]+\))?(!)?:\s*(.+)$/i);
+            const match = title.match(/^(feat|fix|perf|revert|chore|docs|style|refactor|test|build|ci)(\([^)]+\))?(!)?:\s*(.+)$/i);
             const breaking = /^[^:]+!:\s/.test(title) ? '!' : '';
 
             const normalized = match
               ? `${match[1].toLowerCase()}${match[2] ?? ''}${match[3] ?? ''}: ${match[4].trim()}`
-              : `fix${breaking}: ${title}`;
+              : `chore${breaking}: ${title}`;
 
             if (normalized !== title) {
               await github.rest.pulls.update({

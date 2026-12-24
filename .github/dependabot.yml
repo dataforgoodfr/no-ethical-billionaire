@@ -6,18 +6,24 @@ updates:
       interval: weekly
     cooldown:
       default-days: 7
+    commit-message:
+      prefix: "chore"
   - package-ecosystem: docker
     directory: /
     schedule:
       interval: weekly
     cooldown:
       default-days: 7
+    commit-message:
+      prefix: "chore"
   - package-ecosystem: uv
     directory: /backend
     schedule:
       interval: weekly
     cooldown:
       default-days: 7
+    commit-message:
+      prefix: "chore"
     groups:
       backend:
         patterns: ["*"]
@@ -27,6 +33,8 @@ updates:
       interval: weekly
     cooldown:
       default-days: 7
+    commit-message:
+      prefix: "chore"
     groups:
       frontend:
         patterns: ["*"]
