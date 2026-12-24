@@ -15,7 +15,7 @@ Un projet mono repo contenant un sous projet backend, un sous projet fontend et 
 Pour lancer le front et le backend ensemble, et les tester:
 
 - En local : `make run-local`
-- Les images Docker: `make run-docker`
+- Ou, avec les images Docker: `make run-docker`
 
 Et ensuite, pour accéder :
 - au front : http://127.0.0.1:8080/
@@ -23,13 +23,20 @@ Et ensuite, pour accéder :
 
 # Contribuer
 
-## Récupérer le projet
+## Workflow de déploiement
 
-- Installez Github: [Installation de Github Desktop](#installation-de-github-desktop)
-  https://docs.github.com/en/desktop/installing-and-authenticating-to-github-desktop/installing-github-desktop
+Merger un changement sur `main` va:
+- déployer le code l'environnement de staging
+- ouvrir une PR de release (exemple https://github.com/dataforgoodfr/no-ethical-billionaire/pull/64)
 
-- Récupérez le code source: [Cloner le dépôt Github](#clone-github)
-  https://github.com/dataforgoodfr/no-ethical-billionaire
+Merger la PR de release va:
+- déployer le code sur l'environnement de production
+
+/!\ Attention a bien préfixé les PRs avec des préfixes [conventional commit](https://www.conventionalcommits.org/en/v1.0.0/#summary):
+- `feat!:` va créer une version majeure
+- `feat:` une version mineure
+- `fix:`, `chore:`, etc.: une version patch
+
 
 ## Développer côté backend
 
