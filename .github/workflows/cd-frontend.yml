@@ -28,7 +28,7 @@ jobs:
           fetch-depth: 0 # Required so Git can push full history to Clever Cloud
 
       - name: Deploy Frontend to Clever Cloud
-        uses: 47ng/actions-clever-cloud@f496297399b2351f4459d10f556e1c4eff2566b7
+        uses: 47ng/actions-clever-cloud@1a380d04c3b9ccee6b1d99fe7f725e1d706d5e9d
         with:
           appID: ${{ secrets.CLEVER_FRONTEND_APP_ID }}
           force: true
