@@ -23,16 +23,24 @@ Et ensuite, pour accéder :
 
 # Contribuer
 
+## Récupérer le projet
+
+- Installez Github: [Installation de Github Desktop](#installation-de-github-desktop)
+  https://docs.github.com/en/desktop/installing-and-authenticating-to-github-desktop/installing-github-desktop
+
+- Récupérez le code source: [Cloner le dépôt Github](#clone-github)
+  https://github.com/dataforgoodfr/no-ethical-billionaire
+
 ## Workflow de déploiement
 
 Merger un changement sur `main` va:
-- déployer le code l'environnement de staging
+- déployer le code dans l'environnement de staging
 - ouvrir une PR de release (exemple https://github.com/dataforgoodfr/no-ethical-billionaire/pull/64)
 
 Merger la PR de release va:
-- déployer le code sur l'environnement de production
+- déployer le code dans l'environnement de production
 
-/!\ Attention a bien préfixé les PRs avec des préfixes [conventional commit](https://www.conventionalcommits.org/en/v1.0.0/#summary):
+/!\ Attention à bien préfixer les PRs avec des préfixes [conventional commit](https://www.conventionalcommits.org/en/v1.0.0/#summary):
 - `feat!:` va créer une version majeure
 - `feat:` une version mineure
 - `fix:`, `chore:`, etc.: une version patch
