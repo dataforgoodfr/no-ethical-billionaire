@@ -1,0 +1,357 @@
+openapi: 3.1.0
+info:
+  title: No Ethical Billionaire API
+  description: API du projet No Ethical Billionaire
+  version: 0.1.0
+paths:
+  /health:
+    get:
+      tags:
+      - health
+      summary: Health endpoint
+      operationId: get_health
+      responses:
+        '200':
+          description: Service is healthy
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                  - status
+                properties:
+                  status:
+                    type: string
+                    enum:
+                      - ok
+              example:
+                status: ok
+  /api/v1/billionaires:
+    get:
+      tags:
+      - billionaires
+      summary: List all billionaires and their data
+      description: Returns all billionaires with their companies and impacts, sorted
+        by descending worth.
+      operationId: get_api_v1_billionaires
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/BillionairesResponse'
+components:
+  schemas:
+    BillionairesResponse:
+      properties:
+        billionaires:
+          items:
+            $ref: '#/components/schemas/Billionaire'
+          type: array
+          title: Billionaires
+      type: object
+      required:
+      - billionaires
+      title: BillionairesResponse
+    Billionaire:
+      properties:
+        id:
+          type: integer
+          title: Id
+        slug:
+          type: string
+          title: Slug
+        name:
+          type: string
+          title: Name
+        subtitle:
+          type: string
+          title: Subtitle
+          default: ''
+        netWorth:
+          type: integer
+          title: Networth
+          description: Estimated net worth in euros
+        wealthOrigin:
+          anyOf:
+          - $ref: '#/components/schemas/WealthOrigin'
+          - type: 'null'
+        sector:
+          type: string
+          title: Sector
+          default: ''
+        birthDate:
+          type: string
+          title: Birthdate
+          default: ''
+        bio:
+          type: string
+          title: Bio
+          default: ''
+        imageUrl:
+          type: string
+          title: Image URL
+          default: ''
+        wikidataId:
+          type: string
+          title: Wikidataid
+          default: ''
+        sourceUpdatedAt:
+          type: string
+          title: Sourceupdatedat
+          default: ''
+        verified:
+          type: boolean
+          title: Verified
+          default: false
+        sources:
+          items:
+            $ref: '#/components/schemas/Source'
+          type: array
+          title: Sources
+        companies:
+          items:
+            $ref: '#/components/schemas/Company'
+          type: array
+          title: Companies
+        impacts:
+          items:
+            $ref: '#/components/schemas/Impact'
+          type: array
+          title: Impacts
+      type: object
+      required:
+      - id
+      - slug
+      - name
+      - netWorth
+      title: Billionaire
+    WealthOrigin:
+      type: string
+      enum:
+      - inherited
+      - self_made
+      title: WealthOrigin
+    Source:
+      properties:
+        id:
+          type: integer
+          title: Id
+        title:
+          type: string
+          title: Title
+        url:
+          type: string
+          title: URL
+        archiveUrl:
+          type: string
+          title: Archive URL
+          default: ''
+        publishedAt:
+          type: string
+          title: Publishedat
+          default: ''
+        consultedAt:
+          type: string
+          title: Consultedat
+          default: ''
+        proofLevel:
+          anyOf:
+          - $ref: '#/components/schemas/ProofLevel'
+          - type: 'null'
+      type: object
+      required:
+      - id
+      - title
+      - url
+      title: Source
+    Company:
+      properties:
+        id:
+          type: integer
+          title: Id
+        name:
+          type: string
+          title: Name
+        logoUrl:
+          type: string
+          title: Logo URL
+          default: ''
+        siren:
+          type: string
+          title: Siren
+          description: French 9-digit SIREN company identifier
+          default: ''
+        legalEntityIdentifier:
+          type: string
+          title: Legalentityidentifier
+          description: ISO 17442 20-character Legal Entity Identifier (LEI)
+          default: ''
+        country:
+          type: string
+          title: Country
+          description: ISO 3166-1 alpha-2 country code
+          default: ''
+        sector:
+          type: string
+          title: Sector
+          default: ''
+        companyType:
+          type: string
+          title: Companytype
+          default: ''
+        isListed:
+          type: boolean
+          title: Islisted
+          default: false
+        revenue:
+          anyOf:
+          - type: integer
+          - type: 'null'
+          title: Revenue
+          description: Annual revenue in euros
+        capitalSharePercentage:
+          anyOf:
+          - type: number
+          - type: 'null'
+          title: Capitalsharepercentage
+        votingRightsPercentage:
+          anyOf:
+          - type: number
+          - type: 'null'
+          title: Votingrightspercentage
+        ownershipReferenceDate:
+          type: string
+          title: Ownershipreferencedate
+          default: ''
+        parentCompanyId:
+          anyOf:
+          - type: integer
+          - type: 'null'
+          title: Parentcompanyid
+        sources:
+          items:
+            $ref: '#/components/schemas/Source'
+          type: array
+          title: Sources
+      type: object
+      required:
+      - id
+      - name
+      title: Company
+    Impact:
+      properties:
+        id:
+          type: integer
+          title: Id
+        pillar:
+          $ref: '#/components/schemas/Pillar'
+        name:
+          type: string
+          title: Name
+        criterion:
+          type: string
+          title: Criterion
+        subCriterion:
+          type: string
+          title: Subcriterion
+          default: ''
+        indicator:
+          type: string
+          title: Indicator
+          default: ''
+        priority:
+          $ref: '#/components/schemas/Priority'
+        year:
+          anyOf:
+          - type: integer
+          - type: 'null'
+          title: Year
+        status:
+          anyOf:
+          - $ref: '#/components/schemas/ImpactStatus'
+          - type: 'null'
+        attributionMode:
+          anyOf:
+          - $ref: '#/components/schemas/AttributionMode'
+          - type: 'null'
+        proofLevel:
+          anyOf:
+          - $ref: '#/components/schemas/ProofLevel'
+          - type: 'null'
+        sourceDate:
+          type: string
+          title: Sourcedate
+          default: ''
+        verified:
+          type: boolean
+          title: Verified
+          default: false
+        comment:
+          type: string
+          title: Comment
+          default: ''
+        companyId:
+          anyOf:
+          - type: integer
+          - type: 'null'
+          title: Companyid
+        sources:
+          items:
+            $ref: '#/components/schemas/Source'
+          type: array
+          title: Sources
+      type: object
+      required:
+      - id
+      - pillar
+      - name
+      - criterion
+      - priority
+      title: Impact
+    Pillar:
+      properties:
+        id:
+          type: integer
+          title: Id
+        slug:
+          type: string
+          title: Slug
+        label:
+          type: string
+          title: Label
+      type: object
+      required:
+      - id
+      - slug
+      - label
+      title: Pillar
+    Priority:
+      type: string
+      enum:
+      - green
+      - orange
+      - red
+      title: Priority
+    ImpactStatus:
+      type: string
+      enum:
+      - confirmed
+      - alleged
+      - ongoing
+      - resolved
+      title: ImpactStatus
+    AttributionMode:
+      type: string
+      enum:
+      - control
+      - pro_rata
+      title: AttributionMode
+    ProofLevel:
+      type: string
+      enum:
+      - A
+      - B
+      - C
+      title: ProofLevel

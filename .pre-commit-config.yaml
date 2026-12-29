@@ -48,3 +48,13 @@ repos:
       - id: prettier
         files: ^frontend/
         args: [--ignore-path=frontend/.prettierignore]
+  - repo: local
+    hooks:
+      - id: spectral-oas
+        name: Lint OpenAPI spec with Spectral
+        entry: spectral lint backend/openapi.yaml --ruleset .spectral.yaml --fail-severity=error
+        language: node
+        language_version: "22.24.0"
+        additional_dependencies:
+          - "@stoplight/spectral-cli@6.17.1"
+        pass_filenames: false

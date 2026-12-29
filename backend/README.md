@@ -17,6 +17,7 @@ L'API est disponible sur http://localhost:8000.
 ## Endpoints
 
 - `GET /health`
+- `GET /api/v1/billionaires`
 
 ## Tests
 
