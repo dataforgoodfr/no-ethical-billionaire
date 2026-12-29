@@ -1,352 +1,1518 @@
 [
   {
-    "id": 196,
-    "rank": 3,
-    "name": "Artémis Prevost",
-    "wealthCategory": "Santé",
-    "wealth": 31.23377
-  },
-  {
-    "id": 636,
-    "rank": 25,
-    "name": "Valentin Guyot",
-    "wealthCategory": "Distribution",
-    "wealth": 2.8772
-  },
-  {
-    "id": 2,
-    "rank": 39,
-    "name": "Angélique Legrand",
-    "wealthCategory": "Luxe",
-    "wealth": 1.64495
-  },
-  {
-    "id": 919,
-    "rank": 37,
-    "name": "Job Rolland",
-    "wealthCategory": "Mode",
-    "wealth": 1.85943
-  },
-  {
-    "id": 548,
-    "rank": 27,
-    "name": "Valère Schmitt",
-    "wealthCategory": "Télécoms",
-    "wealth": 2.4928
-  },
-  {
-    "id": 269,
-    "rank": 9,
-    "name": "Rachid Martinez",
-    "wealthCategory": "Mode",
-    "wealth": 9.66307
-  },
-  {
-    "id": 459,
-    "rank": 14,
-    "name": "Mlle Aloïse David",
-    "wealthCategory": "Médias",
-    "wealth": 5.82163
-  },
-  {
-    "id": 771,
-    "rank": 6,
-    "name": "Clovis Bernard",
+    "id": 848,
+    "name": "Mahaut Perrin",
     "wealthCategory": "Immobilier",
-    "wealth": 16.07858
+    "wealth": 109.96,
+    "birthDate": "1981-12-16",
+    "companies": [
+      {
+        "name": "Nicolas et Michel",
+        "revenue": 437000000,
+        "sharePercentage": 91.3,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Jean et Boyer",
+        "revenue": 12804000000,
+        "sharePercentage": 25.6,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Mahaut Perrin a bâti sa fortune principalement dans le secteur immobilier. Son groupe contrôle notamment Nicolas et Michel et Jean et Boyer. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 19
   },
   {
-    "id": 304,
-    "rank": 31,
-    "name": "Adam Lucas",
+    "id": 179,
+    "name": "Cassien Leroy",
+    "wealthCategory": "Finance",
+    "wealth": 73.71,
+    "birthDate": "1955-06-19",
+    "companies": [
+      {
+        "name": "Adam EI",
+        "revenue": 15541000000,
+        "sharePercentage": 16.4,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Robin et Roux",
+        "revenue": 10444000000,
+        "sharePercentage": 67.6,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Marie et Roy",
+        "revenue": 15306000000,
+        "sharePercentage": 93.5,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Legrand EI",
+        "revenue": 2655000000,
+        "sharePercentage": 24.7,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Cassien Leroy a bâti sa fortune principalement dans le secteur finance. Son groupe contrôle notamment Adam EI, Robin et Roux, Marie et Roy et Legrand EI. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 30
+  },
+  {
+    "id": 55,
+    "name": "Céleste Bonnet",
     "wealthCategory": "Cosmétiques",
-    "wealth": 2.32089
+    "wealth": 95,
+    "birthDate": "1967-02-20",
+    "companies": [
+      {
+        "name": "Rey SAS",
+        "revenue": 11808000000,
+        "sharePercentage": 15.8,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Gautier SASU",
+        "revenue": 3358000000,
+        "sharePercentage": 75.1,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Céleste Bonnet a bâti sa fortune principalement dans le secteur cosmétiques. Son groupe contrôle notamment Rey SAS et Gautier SASU. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 24
   },
   {
-    "id": 932,
-    "rank": 46,
-    "name": "M Noël Poirier",
-    "wealthCategory": "Industrie",
-    "wealth": 1.40396
+    "id": 362,
+    "name": "Caribert Laurent",
+    "wealthCategory": "Santé",
+    "wealth": 51.3,
+    "birthDate": "1976-09-05",
+    "companies": [
+      {
+        "name": "Bonnet et Lucas",
+        "revenue": 1141000000,
+        "sharePercentage": 77.4,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Bertrand GIE",
+        "revenue": 19319000000,
+        "sharePercentage": 7.9,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Huet SASU",
+        "revenue": 11900000000,
+        "sharePercentage": 75.4,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Schneider et Remy",
+        "revenue": 4129000000,
+        "sharePercentage": 47.5,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Caribert Laurent a bâti sa fortune principalement dans le secteur santé. Son groupe contrôle notamment Bonnet et Lucas, Bertrand GIE, Huet SASU et Schneider et Remy. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 39
   },
   {
-    "id": 421,
-    "rank": 41,
-    "name": "Philémon Aubry",
-    "wealthCategory": "Industrie",
-    "wealth": 1.57295
-  },
-  {
-    "id": 98,
-    "rank": 12,
-    "name": "Prof Eudoxie Remy",
-    "wealthCategory": "Luxe",
-    "wealth": 6.51299
-  },
-  {
-    "id": 128,
-    "rank": 30,
-    "name": "Priscille Barre",
+    "id": 276,
+    "name": "Amélien Guillot",
     "wealthCategory": "Cosmétiques",
-    "wealth": 2.36825
+    "wealth": 73.62,
+    "birthDate": "1946-06-29",
+    "companies": [
+      {
+        "name": "Fleury et Legrand",
+        "revenue": 4263000000,
+        "sharePercentage": 29.8,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Rodriguez et Laurent",
+        "revenue": 8456000000,
+        "sharePercentage": 7.4,
+        "sourceLink": "#"
+      },
+      {
+        "name": "David SA",
+        "revenue": 14239000000,
+        "sharePercentage": 44.5,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Lemoine SCOP",
+        "revenue": 596000000,
+        "sharePercentage": 68.7,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Amélien Guillot a bâti sa fortune principalement dans le secteur cosmétiques. Son groupe contrôle notamment Fleury et Legrand, Rodriguez et Laurent, David SA et Lemoine SCOP. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 31
   },
   {
-    "id": 72,
-    "rank": 40,
-    "name": "Venceslas Leclerc",
+    "id": 530,
+    "name": "Vianney Nicolas",
+    "wealthCategory": "Santé",
+    "wealth": 13.02,
+    "birthDate": "1965-09-21",
+    "companies": [
+      {
+        "name": "Dupuy et Richard",
+        "revenue": 16142000000,
+        "sharePercentage": 34.3,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Le roux SA",
+        "revenue": 13071000000,
+        "sharePercentage": 21.1,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Blanc EI",
+        "revenue": 16042000000,
+        "sharePercentage": 42.8,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Vianney Nicolas a bâti sa fortune principalement dans le secteur santé. Son groupe contrôle notamment Dupuy et Richard, Le roux SA et Blanc EI. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 45
+  },
+  {
+    "id": 306,
+    "name": "Coralie Roux",
     "wealthCategory": "Distribution",
-    "wealth": 1.60505
+    "wealth": 52.79,
+    "birthDate": "1943-07-22",
+    "companies": [
+      {
+        "name": "Royer SCS",
+        "revenue": 17507000000,
+        "sharePercentage": 98.3,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Gonzalez et Paul",
+        "revenue": 14225000000,
+        "sharePercentage": 43.9,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Baron EI",
+        "revenue": 228000000,
+        "sharePercentage": 92.7,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Dumont SNC",
+        "revenue": 17221000000,
+        "sharePercentage": 11.6,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Schneider et Perrin",
+        "revenue": 4893000000,
+        "sharePercentage": 74.2,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Coralie Roux a bâti sa fortune principalement dans le secteur distribution. Son groupe contrôle notamment Royer SCS, Gonzalez et Paul, Baron EI, Dumont SNC et Schneider et Perrin. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 38
   },
   {
-    "id": 880,
-    "rank": 44,
-    "name": "Mme Francia Brunet",
-    "wealthCategory": "Cosmétiques",
-    "wealth": 1.46185
+    "id": 305,
+    "name": "Childebert Berger",
+    "wealthCategory": "Agro-alimentaire",
+    "wealth": 12.47,
+    "birthDate": "1979-10-26",
+    "companies": [
+      {
+        "name": "Lefebvre et Legrand",
+        "revenue": 15654000000,
+        "sharePercentage": 30.6,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Huet SEM",
+        "revenue": 6491000000,
+        "sharePercentage": 48.1,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Guerin et Remy",
+        "revenue": 1843000000,
+        "sharePercentage": 53.2,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Perrin SCS",
+        "revenue": 13048000000,
+        "sharePercentage": 20.2,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Childebert Berger a bâti sa fortune principalement dans le secteur agro-alimentaire. Son groupe contrôle notamment Lefebvre et Legrand, Huet SEM, Guerin et Remy et Perrin SCS. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 46
   },
   {
-    "id": 920,
-    "rank": 28,
-    "name": "Annabelle Fleury",
+    "id": 112,
+    "name": "M Philibert Lambert",
+    "wealthCategory": "Finance",
+    "wealth": 130.77,
+    "birthDate": "1973-04-06",
+    "companies": [
+      {
+        "name": "Schneider et Roux",
+        "revenue": 13153000000,
+        "sharePercentage": 77.3,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Dupont SAS",
+        "revenue": 3546000000,
+        "sharePercentage": 68.7,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Paul SARL",
+        "revenue": 10093000000,
+        "sharePercentage": 35.6,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Blanchard et Rodriguez",
+        "revenue": 3336000000,
+        "sharePercentage": 90.7,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "M Philibert Lambert a bâti sa fortune principalement dans le secteur finance. Son groupe contrôle notamment Schneider et Roux, Dupont SAS, Paul SARL et Blanchard et Rodriguez. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 17
+  },
+  {
+    "id": 250,
+    "name": "Zacharie Garnier",
+    "wealthCategory": "Santé",
+    "wealth": 3.8,
+    "birthDate": "1967-01-22",
+    "companies": [
+      {
+        "name": "Barre et Boyer",
+        "revenue": 287000000,
+        "sharePercentage": 86.6,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Pons EI",
+        "revenue": 6977000000,
+        "sharePercentage": 80.1,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Zacharie Garnier a bâti sa fortune principalement dans le secteur santé. Son groupe contrôle notamment Barre et Boyer et Pons EI. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 49
+  },
+  {
+    "id": 917,
+    "name": "Désiré Olivier",
+    "wealthCategory": "Télécoms",
+    "wealth": 172.45,
+    "birthDate": "1935-01-29",
+    "companies": [
+      {
+        "name": "Marty et Leclercq",
+        "revenue": 6437000000,
+        "sharePercentage": 72.5,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Désiré Olivier a bâti sa fortune principalement dans le secteur télécoms. Son groupe contrôle notamment Marty et Leclercq. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 10
+  },
+  {
+    "id": 264,
+    "name": "Moïsette Lemoine",
     "wealthCategory": "Distribution",
-    "wealth": 2.44294
+    "wealth": 81.56,
+    "birthDate": "1965-04-11",
+    "companies": [
+      {
+        "name": "Morin et Mathieu",
+        "revenue": 7575000000,
+        "sharePercentage": 9.7,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Clement et Fleury",
+        "revenue": 7102000000,
+        "sharePercentage": 87.9,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Meyer GIE",
+        "revenue": 16571000000,
+        "sharePercentage": 20.8,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Moïsette Lemoine a bâti sa fortune principalement dans le secteur distribution. Son groupe contrôle notamment Morin et Mathieu, Clement et Fleury et Meyer GIE. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 27
   },
   {
-    "id": 888,
-    "rank": 20,
-    "name": "Constantin Schneider",
-    "wealthCategory": "Télécoms",
-    "wealth": 3.90264
+    "id": 718,
+    "name": "M Sauveur Maillard",
+    "wealthCategory": "Santé",
+    "wealth": 169,
+    "birthDate": "1978-06-17",
+    "companies": [
+      {
+        "name": "Gautier SARL",
+        "revenue": 4552000000,
+        "sharePercentage": 12.9,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Perrot SARL",
+        "revenue": 9769000000,
+        "sharePercentage": 43.2,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Lemaire SCA",
+        "revenue": 16639000000,
+        "sharePercentage": 14.7,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "M Sauveur Maillard a bâti sa fortune principalement dans le secteur santé. Son groupe contrôle notamment Gautier SARL, Perrot SARL et Lemaire SCA. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 11
   },
   {
-    "id": 220,
-    "rank": 26,
-    "name": "Lucie Louis",
+    "id": 865,
+    "name": "Gustavine Laurent",
+    "wealthCategory": "Finance",
+    "wealth": 102.32,
+    "birthDate": "1964-09-09",
+    "companies": [
+      {
+        "name": "Joly EI",
+        "revenue": 870000000,
+        "sharePercentage": 30.4,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Gustavine Laurent a bâti sa fortune principalement dans le secteur finance. Son groupe contrôle notamment Joly EI. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 21
+  },
+  {
+    "id": 807,
+    "name": "Arabelle Clement",
+    "wealthCategory": "Immobilier",
+    "wealth": 115.25,
+    "birthDate": "1965-03-19",
+    "companies": [
+      {
+        "name": "Le roux et Meyer",
+        "revenue": 10400000000,
+        "sharePercentage": 88,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Robert GIE",
+        "revenue": 10071000000,
+        "sharePercentage": 44.7,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Dumas SA",
+        "revenue": 9026000000,
+        "sharePercentage": 62.3,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Breton et Blanchard",
+        "revenue": 15087000000,
+        "sharePercentage": 52.2,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Picard et Laurent",
+        "revenue": 10772000000,
+        "sharePercentage": 45.6,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Arabelle Clement a bâti sa fortune principalement dans le secteur immobilier. Son groupe contrôle notamment Le roux et Meyer, Robert GIE, Dumas SA, Breton et Blanchard et Picard et Laurent. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 18
+  },
+  {
+    "id": 211,
+    "name": "Patrice Gerard",
     "wealthCategory": "Cosmétiques",
-    "wealth": 2.73594
+    "wealth": 100.58,
+    "birthDate": "1937-02-01",
+    "companies": [
+      {
+        "name": "Julien et Guyot",
+        "revenue": 6826000000,
+        "sharePercentage": 67,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Meunier et Carpentier",
+        "revenue": 13533000000,
+        "sharePercentage": 63.8,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Morin SCOP",
+        "revenue": 1739000000,
+        "sharePercentage": 11.3,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Patrice Gerard a bâti sa fortune principalement dans le secteur cosmétiques. Son groupe contrôle notamment Julien et Guyot, Meunier et Carpentier et Morin SCOP. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 22
   },
   {
-    "id": 615,
-    "rank": 50,
-    "name": "Clotilde Caron",
-    "wealthCategory": "Mode",
-    "wealth": 1.22145
+    "id": 168,
+    "name": "Alexandrine Gautier",
+    "wealthCategory": "Agro-alimentaire",
+    "wealth": 179.62,
+    "birthDate": "1951-12-13",
+    "companies": [
+      {
+        "name": "Lemoine et Meyer",
+        "revenue": 11119000000,
+        "sharePercentage": 7.3,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Alexandrine Gautier a bâti sa fortune principalement dans le secteur agro-alimentaire. Son groupe contrôle notamment Lemoine et Meyer. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 7
   },
   {
-    "id": 444,
-    "rank": 8,
-    "name": "Valérie Marty",
-    "wealthCategory": "Industrie",
-    "wealth": 11.37097
+    "id": 47,
+    "name": "Huguette Bernard",
+    "wealthCategory": "Immobilier",
+    "wealth": 37.64,
+    "birthDate": "1960-06-23",
+    "companies": [
+      {
+        "name": "Girard SCS",
+        "revenue": 2209000000,
+        "sharePercentage": 62,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Gaillard et Robert",
+        "revenue": 8261000000,
+        "sharePercentage": 67.4,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Dupuis SAS",
+        "revenue": 3691000000,
+        "sharePercentage": 16.6,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Guillaume SEM",
+        "revenue": 15800000000,
+        "sharePercentage": 53.4,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Gerard et Marty",
+        "revenue": 3661000000,
+        "sharePercentage": 15.7,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Huguette Bernard a bâti sa fortune principalement dans le secteur immobilier. Son groupe contrôle notamment Girard SCS, Gaillard et Robert, Dupuis SAS, Guillaume SEM et Gerard et Marty. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 42
   },
   {
-    "id": 516,
-    "rank": 36,
-    "name": "Pécine Lambert",
-    "wealthCategory": "Télécoms",
-    "wealth": 1.89738
-  },
-  {
-    "id": 363,
-    "rank": 47,
-    "name": "Falba Giraud",
-    "wealthCategory": "Médias",
-    "wealth": 1.3181
-  },
-  {
-    "id": 603,
-    "rank": 17,
-    "name": "Bertille Guillaume",
-    "wealthCategory": "Luxe",
-    "wealth": 4.3485
-  },
-  {
-    "id": 684,
-    "rank": 4,
-    "name": "Conception Moulin",
-    "wealthCategory": "Mode",
-    "wealth": 24.84116
-  },
-  {
-    "id": 824,
-    "rank": 18,
+    "id": 40,
     "name": "Adrienne Joly",
-    "wealthCategory": "Industrie",
-    "wealth": 4.26153
-  },
-  {
-    "id": 974,
-    "rank": 1,
-    "name": "Venance Caron",
-    "wealthCategory": "Immobilier",
-    "wealth": 119.27073
-  },
-  {
-    "id": 452,
-    "rank": 19,
-    "name": "Adolphie Robin",
-    "wealthCategory": "Luxe",
-    "wealth": 4.18367
-  },
-  {
-    "id": 221,
-    "rank": 21,
-    "name": "Herbert Paris",
-    "wealthCategory": "Industrie",
-    "wealth": 3.40408
-  },
-  {
-    "id": 107,
-    "rank": 22,
-    "name": "Véronique Rey",
-    "wealthCategory": "Santé",
-    "wealth": 3.336
-  },
-  {
-    "id": 202,
-    "rank": 38,
-    "name": "Adegrin Lopez",
     "wealthCategory": "Distribution",
-    "wealth": 1.66468
-  },
-  {
-    "id": 24,
-    "rank": 10,
-    "name": "Angadrême Fernandez",
-    "wealthCategory": "Cosmétiques",
-    "wealth": 8.76133
-  },
-  {
-    "id": 569,
-    "rank": 33,
-    "name": "Cyprien Moulin",
-    "wealthCategory": "Finance",
-    "wealth": 2.07296
-  },
-  {
-    "id": 608,
-    "rank": 35,
-    "name": "Oger Dumont",
-    "wealthCategory": "Finance",
-    "wealth": 1.99087
-  },
-  {
-    "id": 875,
-    "rank": 29,
-    "name": "Gaston Girard",
-    "wealthCategory": "Santé",
-    "wealth": 2.39125
-  },
-  {
-    "id": 425,
-    "rank": 16,
-    "name": "Gwenaëlle Fernandez",
-    "wealthCategory": "Santé",
-    "wealth": 4.68751
-  },
-  {
-    "id": 296,
-    "rank": 32,
-    "name": "M Auguste Fournier",
-    "wealthCategory": "Santé",
-    "wealth": 2.22126
-  },
-  {
-    "id": 743,
-    "rank": 34,
-    "name": "Xavière Renaud",
-    "wealthCategory": "Télécoms",
-    "wealth": 2.0315
-  },
-  {
-    "id": 15,
-    "rank": 48,
-    "name": "Fulbert Mathieu",
-    "wealthCategory": "Médias",
-    "wealth": 1.28955
-  },
-  {
-    "id": 371,
-    "rank": 11,
-    "name": "Élzéar Dubois",
-    "wealthCategory": "Mode",
-    "wealth": 7.997
-  },
-  {
-    "id": 574,
-    "rank": 43,
-    "name": "Aymon Meunier",
-    "wealthCategory": "Mode",
-    "wealth": 1.51066
-  },
-  {
-    "id": 351,
-    "rank": 5,
-    "name": "Lucas Pierre",
-    "wealthCategory": "Mode",
-    "wealth": 17.69297
-  },
-  {
-    "id": 899,
-    "rank": 49,
-    "name": "Prof Yvonne Le roux",
-    "wealthCategory": "Immobilier",
-    "wealth": 1.24638
-  },
-  {
-    "id": 499,
-    "rank": 42,
-    "name": "M Boniface Philippe",
-    "wealthCategory": "Télécoms",
-    "wealth": 1.54149
-  },
-  {
-    "id": 520,
-    "rank": 15,
-    "name": "M Alban Le roux",
-    "wealthCategory": "Médias",
-    "wealth": 5.06296
-  },
-  {
-    "id": 727,
-    "rank": 13,
-    "name": "Sylvestre Poirier",
-    "wealthCategory": "Immobilier",
-    "wealth": 6.02264
-  },
-  {
-    "id": 330,
-    "rank": 2,
-    "name": "Mélanie Martinez",
-    "wealthCategory": "Mode",
-    "wealth": 57.04253
-  },
-  {
-    "id": 792,
-    "rank": 7,
-    "name": "Aglaé Dupont",
-    "wealthCategory": "Industrie",
-    "wealth": 11.74604
-  },
-  {
-    "id": 12,
-    "rank": 23,
-    "name": "Élia Carpentier",
-    "wealthCategory": "Mode",
-    "wealth": 3.19304
+    "wealth": 100.21,
+    "birthDate": "1972-11-13",
+    "companies": [
+      {
+        "name": "Paris et Mercier",
+        "revenue": 537000000,
+        "sharePercentage": 43.5,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Rodriguez et Jacquet",
+        "revenue": 19840000000,
+        "sharePercentage": 76.1,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Adrienne Joly a bâti sa fortune principalement dans le secteur distribution. Son groupe contrôle notamment Paris et Mercier et Rodriguez et Jacquet. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 23
   },
   {
     "id": 201,
-    "rank": 45,
-    "name": "Azélie Petit",
-    "wealthCategory": "Santé",
-    "wealth": 1.43261
+    "name": "Alpinien Paul",
+    "wealthCategory": "Luxe",
+    "wealth": 11.02,
+    "birthDate": "1936-04-28",
+    "companies": [
+      {
+        "name": "Michel et Denis",
+        "revenue": 17399000000,
+        "sharePercentage": 14.8,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Alpinien Paul a bâti sa fortune principalement dans le secteur luxe. Son groupe contrôle notamment Michel et Denis. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 47
   },
   {
-    "id": 918,
-    "rank": 24,
-    "name": "Sylvie Morel",
+    "id": 998,
+    "name": "Brice Duval",
+    "wealthCategory": "Immobilier",
+    "wealth": 33.32,
+    "birthDate": "1960-08-04",
+    "companies": [
+      {
+        "name": "Dumas et Sanchez",
+        "revenue": 7838000000,
+        "sharePercentage": 24.4,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Barbier et Carpentier",
+        "revenue": 10726000000,
+        "sharePercentage": 53.4,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Brice Duval a bâti sa fortune principalement dans le secteur immobilier. Son groupe contrôle notamment Dumas et Sanchez et Barbier et Carpentier. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 43
+  },
+  {
+    "id": 373,
+    "name": "Salomé Brun",
+    "wealthCategory": "Immobilier",
+    "wealth": 80.96,
+    "birthDate": "1955-02-18",
+    "companies": [
+      {
+        "name": "Charpentier GIE",
+        "revenue": 12016000000,
+        "sharePercentage": 67.6,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Carre SCOP",
+        "revenue": 6975000000,
+        "sharePercentage": 84,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Francois SNC",
+        "revenue": 13465000000,
+        "sharePercentage": 40.8,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Salomé Brun a bâti sa fortune principalement dans le secteur immobilier. Son groupe contrôle notamment Charpentier GIE, Carre SCOP et Francois SNC. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 28
+  },
+  {
+    "id": 760,
+    "name": "Oger Rodriguez",
+    "wealthCategory": "Industrie",
+    "wealth": 40.48,
+    "birthDate": "1956-05-27",
+    "companies": [
+      {
+        "name": "Robin et Nguyen",
+        "revenue": 14695000000,
+        "sharePercentage": 25.4,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Lucas SEM",
+        "revenue": 12081000000,
+        "sharePercentage": 75.2,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Gonzalez et Lacroix",
+        "revenue": 10806000000,
+        "sharePercentage": 24.8,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Vasseur SA",
+        "revenue": 15091000000,
+        "sharePercentage": 94.5,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Oger Rodriguez a bâti sa fortune principalement dans le secteur industrie. Son groupe contrôle notamment Robin et Nguyen, Lucas SEM, Gonzalez et Lacroix et Vasseur SA. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 41
+  },
+  {
+    "id": 474,
+    "name": "M Gabriel Colin",
+    "wealthCategory": "Télécoms",
+    "wealth": 2.62,
+    "birthDate": "1975-12-27",
+    "companies": [
+      {
+        "name": "Deschamps SCA",
+        "revenue": 6975000000,
+        "sharePercentage": 7,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Brun EI",
+        "revenue": 18278000000,
+        "sharePercentage": 94,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Riviere et Dumas",
+        "revenue": 10601000000,
+        "sharePercentage": 85.6,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Aubert SCA",
+        "revenue": 9087000000,
+        "sharePercentage": 87.8,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "M Gabriel Colin a bâti sa fortune principalement dans le secteur télécoms. Son groupe contrôle notamment Deschamps SCA, Brun EI, Riviere et Dumas et Aubert SCA. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 50
+  },
+  {
+    "id": 510,
+    "name": "Zéphirin Garcia",
+    "wealthCategory": "Industrie",
+    "wealth": 64.4,
+    "birthDate": "1953-09-15",
+    "companies": [
+      {
+        "name": "Martin et Laurent",
+        "revenue": 5221000000,
+        "sharePercentage": 9.2,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Carpentier SCOP",
+        "revenue": 8396000000,
+        "sharePercentage": 40,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Garnier et Renaud",
+        "revenue": 15514000000,
+        "sharePercentage": 38.5,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Zéphirin Garcia a bâti sa fortune principalement dans le secteur industrie. Son groupe contrôle notamment Martin et Laurent, Carpentier SCOP et Garnier et Renaud. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 34
+  },
+  {
+    "id": 945,
+    "name": "Noëlle Roux",
+    "wealthCategory": "Finance",
+    "wealth": 194.06,
+    "birthDate": "1949-07-09",
+    "companies": [
+      {
+        "name": "Martin et Legrand",
+        "revenue": 14591000000,
+        "sharePercentage": 76.3,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Noëlle Roux a bâti sa fortune principalement dans le secteur finance. Son groupe contrôle notamment Martin et Legrand. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 3
+  },
+  {
+    "id": 110,
+    "name": "Mme Clotilde Rolland",
+    "wealthCategory": "Finance",
+    "wealth": 159.96,
+    "birthDate": "1948-01-04",
+    "companies": [
+      {
+        "name": "Dupuy SARL",
+        "revenue": 8519000000,
+        "sharePercentage": 43.5,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Menard et Fournier",
+        "revenue": 19227000000,
+        "sharePercentage": 14.2,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Adam SEM",
+        "revenue": 16123000000,
+        "sharePercentage": 89.2,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Paul SARL",
+        "revenue": 19006000000,
+        "sharePercentage": 95.5,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Mme Clotilde Rolland a bâti sa fortune principalement dans le secteur finance. Son groupe contrôle notamment Dupuy SARL, Menard et Fournier, Adam SEM et Paul SARL. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 13
+  },
+  {
+    "id": 465,
+    "name": "Mahaut Faure",
+    "wealthCategory": "Santé",
+    "wealth": 149.46,
+    "birthDate": "1970-11-17",
+    "companies": [
+      {
+        "name": "Roux et Riviere",
+        "revenue": 17769000000,
+        "sharePercentage": 94.9,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Gerard SEM",
+        "revenue": 16106000000,
+        "sharePercentage": 60.6,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Fournier SCA",
+        "revenue": 1271000000,
+        "sharePercentage": 8.3,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Guillaume et Menard",
+        "revenue": 15263000000,
+        "sharePercentage": 29,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Royer EI",
+        "revenue": 17018000000,
+        "sharePercentage": 28.2,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Mahaut Faure a bâti sa fortune principalement dans le secteur santé. Son groupe contrôle notamment Roux et Riviere, Gerard SEM, Fournier SCA, Guillaume et Menard et Royer EI. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 14
+  },
+  {
+    "id": 142,
+    "name": "Philomène Blanchard",
+    "wealthCategory": "Médias",
+    "wealth": 71.36,
+    "birthDate": "1955-01-10",
+    "companies": [
+      {
+        "name": "Richard SNC",
+        "revenue": 18478000000,
+        "sharePercentage": 93.8,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Benoit SCA",
+        "revenue": 8756000000,
+        "sharePercentage": 7.4,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Philomène Blanchard a bâti sa fortune principalement dans le secteur médias. Son groupe contrôle notamment Richard SNC et Benoit SCA. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 33
+  },
+  {
+    "id": 538,
+    "name": "M Victorien Dupont",
+    "wealthCategory": "Médias",
+    "wealth": 194.51,
+    "birthDate": "1961-12-31",
+    "companies": [
+      {
+        "name": "Robert SAS",
+        "revenue": 1345000000,
+        "sharePercentage": 65.4,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Charles et Le gall",
+        "revenue": 7589000000,
+        "sharePercentage": 83.2,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Picard et Roussel",
+        "revenue": 3906000000,
+        "sharePercentage": 21.4,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Renault SEM",
+        "revenue": 13767000000,
+        "sharePercentage": 43.7,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "M Victorien Dupont a bâti sa fortune principalement dans le secteur médias. Son groupe contrôle notamment Robert SAS, Charles et Le gall, Picard et Roussel et Renault SEM. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 2
+  },
+  {
+    "id": 299,
+    "name": "Émérencie Collet",
+    "wealthCategory": "Santé",
+    "wealth": 192.72,
+    "birthDate": "1961-01-02",
+    "companies": [
+      {
+        "name": "Bertrand et Richard",
+        "revenue": 7654000000,
+        "sharePercentage": 33.5,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Robert SAS",
+        "revenue": 12308000000,
+        "sharePercentage": 28.5,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Francois et Charpentier",
+        "revenue": 4588000000,
+        "sharePercentage": 24.9,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Dumont et Menard",
+        "revenue": 11544000000,
+        "sharePercentage": 24.9,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Émérencie Collet a bâti sa fortune principalement dans le secteur santé. Son groupe contrôle notamment Bertrand et Richard, Robert SAS, Francois et Charpentier et Dumont et Menard. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 4
+  },
+  {
+    "id": 665,
+    "name": "Dr Audebert Durand",
     "wealthCategory": "Agro-alimentaire",
-    "wealth": 2.92089
+    "wealth": 61.64,
+    "birthDate": "1975-04-16",
+    "companies": [
+      {
+        "name": "Duval SCA",
+        "revenue": 4242000000,
+        "sharePercentage": 79.9,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Hubert et Thomas",
+        "revenue": 12733000000,
+        "sharePercentage": 64.5,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Pierre et Dupuis",
+        "revenue": 12341000000,
+        "sharePercentage": 38.4,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Dr Audebert Durand a bâti sa fortune principalement dans le secteur agro-alimentaire. Son groupe contrôle notamment Duval SCA, Hubert et Thomas et Pierre et Dupuis. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 35
+  },
+  {
+    "id": 364,
+    "name": "Émeric Benoit",
+    "wealthCategory": "Télécoms",
+    "wealth": 182.05,
+    "birthDate": "1940-06-18",
+    "companies": [
+      {
+        "name": "Lambert SNC",
+        "revenue": 18381000000,
+        "sharePercentage": 91.8,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Émeric Benoit a bâti sa fortune principalement dans le secteur télécoms. Son groupe contrôle notamment Lambert SNC. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 6
+  },
+  {
+    "id": 623,
+    "name": "Dominique Lucas",
+    "wealthCategory": "Mode",
+    "wealth": 160.02,
+    "birthDate": "1971-09-18",
+    "companies": [
+      {
+        "name": "Guyot SCS",
+        "revenue": 4851000000,
+        "sharePercentage": 70.7,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Girard et Leclercq",
+        "revenue": 13964000000,
+        "sharePercentage": 93.1,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Blanc et Breton",
+        "revenue": 4632000000,
+        "sharePercentage": 30.9,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Nguyen SNC",
+        "revenue": 6539000000,
+        "sharePercentage": 8.8,
+        "sourceLink": "#"
+      },
+      {
+        "name": "David et Renault",
+        "revenue": 12878000000,
+        "sharePercentage": 87.7,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Dominique Lucas a bâti sa fortune principalement dans le secteur mode. Son groupe contrôle notamment Guyot SCS, Girard et Leclercq, Blanc et Breton, Nguyen SNC et David et Renault. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 12
+  },
+  {
+    "id": 643,
+    "name": "Coline Noel",
+    "wealthCategory": "Mode",
+    "wealth": 93.47,
+    "birthDate": "1966-09-09",
+    "companies": [
+      {
+        "name": "Remy SAS",
+        "revenue": 14286000000,
+        "sharePercentage": 81.5,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Benoit SCS",
+        "revenue": 15781000000,
+        "sharePercentage": 70.7,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Vidal et Rodriguez",
+        "revenue": 10418000000,
+        "sharePercentage": 95,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Garnier SCOP",
+        "revenue": 10236000000,
+        "sharePercentage": 69.6,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Coline Noel a bâti sa fortune principalement dans le secteur mode. Son groupe contrôle notamment Remy SAS, Benoit SCS, Vidal et Rodriguez et Garnier SCOP. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 25
+  },
+  {
+    "id": 420,
+    "name": "Fantin Simon",
+    "wealthCategory": "Mode",
+    "wealth": 90.91,
+    "birthDate": "1936-08-03",
+    "companies": [
+      {
+        "name": "Francois et Noel",
+        "revenue": 10926000000,
+        "sharePercentage": 67.2,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Dupuis et Bertrand",
+        "revenue": 12021000000,
+        "sharePercentage": 94.7,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Renaud et Morel",
+        "revenue": 19548000000,
+        "sharePercentage": 57,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Perez et Richard",
+        "revenue": 18735000000,
+        "sharePercentage": 24.3,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Fantin Simon a bâti sa fortune principalement dans le secteur mode. Son groupe contrôle notamment Francois et Noel, Dupuis et Bertrand, Renaud et Morel et Perez et Richard. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 26
+  },
+  {
+    "id": 403,
+    "name": "Adolphe Dupuy",
+    "wealthCategory": "Santé",
+    "wealth": 74.62,
+    "birthDate": "1978-06-03",
+    "companies": [
+      {
+        "name": "Gauthier et Dumont",
+        "revenue": 10336000000,
+        "sharePercentage": 21.7,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Schneider SNC",
+        "revenue": 6334000000,
+        "sharePercentage": 84.1,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Mercier SCOP",
+        "revenue": 14240000000,
+        "sharePercentage": 10.3,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Adolphe Dupuy a bâti sa fortune principalement dans le secteur santé. Son groupe contrôle notamment Gauthier et Dumont, Schneider SNC et Mercier SCOP. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 29
+  },
+  {
+    "id": 391,
+    "name": "Clotilde Leroy",
+    "wealthCategory": "Luxe",
+    "wealth": 61.47,
+    "birthDate": "1935-11-04",
+    "companies": [
+      {
+        "name": "Lambert et Duval",
+        "revenue": 14848000000,
+        "sharePercentage": 32.5,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Gonzalez SNC",
+        "revenue": 6956000000,
+        "sharePercentage": 18.7,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Lambert SCOP",
+        "revenue": 17364000000,
+        "sharePercentage": 5.7,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Clotilde Leroy a bâti sa fortune principalement dans le secteur luxe. Son groupe contrôle notamment Lambert et Duval, Gonzalez SNC et Lambert SCOP. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 36
+  },
+  {
+    "id": 406,
+    "name": "Mlle Angilberte Mercier",
+    "wealthCategory": "Agro-alimentaire",
+    "wealth": 173.43,
+    "birthDate": "1937-08-10",
+    "companies": [
+      {
+        "name": "Guillaume et Rey",
+        "revenue": 8413000000,
+        "sharePercentage": 25.8,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Rolland SNC",
+        "revenue": 15025000000,
+        "sharePercentage": 95.9,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Fernandez et Gauthier",
+        "revenue": 13277000000,
+        "sharePercentage": 98.8,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Mlle Angilberte Mercier a bâti sa fortune principalement dans le secteur agro-alimentaire. Son groupe contrôle notamment Guillaume et Rey, Rolland SNC et Fernandez et Gauthier. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 9
+  },
+  {
+    "id": 80,
+    "name": "Réjean Olivier",
+    "wealthCategory": "Finance",
+    "wealth": 187.42,
+    "birthDate": "1941-08-06",
+    "companies": [
+      {
+        "name": "Vasseur et Muller",
+        "revenue": 12786000000,
+        "sharePercentage": 49.9,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Renard et Lopez",
+        "revenue": 9492000000,
+        "sharePercentage": 44.5,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Benoit SEM",
+        "revenue": 15241000000,
+        "sharePercentage": 33.6,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Bourgeois SNC",
+        "revenue": 12530000000,
+        "sharePercentage": 46.4,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Réjean Olivier a bâti sa fortune principalement dans le secteur finance. Son groupe contrôle notamment Vasseur et Muller, Renard et Lopez, Benoit SEM et Bourgeois SNC. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 5
+  },
+  {
+    "id": 57,
+    "name": "Prof Fulbert Gonzalez",
+    "wealthCategory": "Finance",
+    "wealth": 45.4,
+    "birthDate": "1949-04-16",
+    "companies": [
+      {
+        "name": "Martinez GIE",
+        "revenue": 5297000000,
+        "sharePercentage": 38.1,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Brun SEM",
+        "revenue": 4668000000,
+        "sharePercentage": 32.6,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Marchand GIE",
+        "revenue": 19466000000,
+        "sharePercentage": 46.8,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Dupont SCA",
+        "revenue": 15829000000,
+        "sharePercentage": 85.3,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Bernard et Lecomte",
+        "revenue": 5146000000,
+        "sharePercentage": 20.8,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Prof Fulbert Gonzalez a bâti sa fortune principalement dans le secteur finance. Son groupe contrôle notamment Martinez GIE, Brun SEM, Marchand GIE, Dupont SCA et Bernard et Lecomte. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 40
+  },
+  {
+    "id": 79,
+    "name": "Mme Delphine Caron",
+    "wealthCategory": "Industrie",
+    "wealth": 15.54,
+    "birthDate": "1974-11-04",
+    "companies": [
+      {
+        "name": "Gonzalez SNC",
+        "revenue": 15556000000,
+        "sharePercentage": 14.3,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Laine et Aubry",
+        "revenue": 10476000000,
+        "sharePercentage": 88.2,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Laine et Paul",
+        "revenue": 19173000000,
+        "sharePercentage": 46.1,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Carre SNC",
+        "revenue": 15636000000,
+        "sharePercentage": 36.5,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Roger et Dupuis",
+        "revenue": 556000000,
+        "sharePercentage": 34.1,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Mme Delphine Caron a bâti sa fortune principalement dans le secteur industrie. Son groupe contrôle notamment Gonzalez SNC, Laine et Aubry, Laine et Paul, Carre SNC et Roger et Dupuis. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 44
+  },
+  {
+    "id": 695,
+    "name": "Jocelyn Guillaume",
+    "wealthCategory": "Industrie",
+    "wealth": 73.19,
+    "birthDate": "1952-07-27",
+    "companies": [
+      {
+        "name": "Dupuis SNC",
+        "revenue": 19053000000,
+        "sharePercentage": 40.3,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Baron et Duval",
+        "revenue": 15711000000,
+        "sharePercentage": 36.3,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Picard SASU",
+        "revenue": 8366000000,
+        "sharePercentage": 68.8,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Leclercq GIE",
+        "revenue": 13824000000,
+        "sharePercentage": 63.4,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Jocelyn Guillaume a bâti sa fortune principalement dans le secteur industrie. Son groupe contrôle notamment Dupuis SNC, Baron et Duval, Picard SASU et Leclercq GIE. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 32
+  },
+  {
+    "id": 30,
+    "name": "Angeline Le roux",
+    "wealthCategory": "Luxe",
+    "wealth": 144.24,
+    "birthDate": "1951-12-13",
+    "companies": [
+      {
+        "name": "Philippe et Muller",
+        "revenue": 19893000000,
+        "sharePercentage": 14.2,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Dufour et Meyer",
+        "revenue": 4935000000,
+        "sharePercentage": 32.7,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Jean SCS",
+        "revenue": 13434000000,
+        "sharePercentage": 23.9,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Colin et Fabre",
+        "revenue": 1141000000,
+        "sharePercentage": 14.3,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Durand et Caron",
+        "revenue": 12453000000,
+        "sharePercentage": 10.7,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Angeline Le roux a bâti sa fortune principalement dans le secteur luxe. Son groupe contrôle notamment Philippe et Muller, Dufour et Meyer, Jean SCS, Colin et Fabre et Durand et Caron. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 15
+  },
+  {
+    "id": 499,
+    "name": "Alexandrine Renault",
+    "wealthCategory": "Industrie",
+    "wealth": 196.34,
+    "birthDate": "1970-02-07",
+    "companies": [
+      {
+        "name": "Roussel SCOP",
+        "revenue": 4673000000,
+        "sharePercentage": 33,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Schmitt et Aubry",
+        "revenue": 10577000000,
+        "sharePercentage": 14.6,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Roux et Barre",
+        "revenue": 2749000000,
+        "sharePercentage": 6.9,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Remy SNC",
+        "revenue": 12612000000,
+        "sharePercentage": 90.8,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Alexandrine Renault a bâti sa fortune principalement dans le secteur industrie. Son groupe contrôle notamment Roussel SCOP, Schmitt et Aubry, Roux et Barre et Remy SNC. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 1
+  },
+  {
+    "id": 133,
+    "name": "Romane Pons",
+    "wealthCategory": "Santé",
+    "wealth": 104.09,
+    "birthDate": "1968-06-18",
+    "companies": [
+      {
+        "name": "Faure et Blanchard",
+        "revenue": 1016000000,
+        "sharePercentage": 87.5,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Leroy GIE",
+        "revenue": 17625000000,
+        "sharePercentage": 95.9,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Romane Pons a bâti sa fortune principalement dans le secteur santé. Son groupe contrôle notamment Faure et Blanchard et Leroy GIE. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 20
+  },
+  {
+    "id": 31,
+    "name": "Anselme Leclerc",
+    "wealthCategory": "Industrie",
+    "wealth": 55.82,
+    "birthDate": "1947-04-20",
+    "companies": [
+      {
+        "name": "Renault et Joly",
+        "revenue": 16844000000,
+        "sharePercentage": 76.6,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Lecomte et Renault",
+        "revenue": 1968000000,
+        "sharePercentage": 46.5,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Anselme Leclerc a bâti sa fortune principalement dans le secteur industrie. Son groupe contrôle notamment Renault et Joly et Lecomte et Renault. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 37
+  },
+  {
+    "id": 639,
+    "name": "Lorraine Sanchez",
+    "wealthCategory": "Médias",
+    "wealth": 132.17,
+    "birthDate": "1936-08-26",
+    "companies": [
+      {
+        "name": "Louis et Morel",
+        "revenue": 14794000000,
+        "sharePercentage": 62.4,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Berger et Jacquet",
+        "revenue": 14998000000,
+        "sharePercentage": 88.7,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Cousin EURL",
+        "revenue": 16199000000,
+        "sharePercentage": 22.5,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Maillard SCA",
+        "revenue": 12975000000,
+        "sharePercentage": 22.4,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Lorraine Sanchez a bâti sa fortune principalement dans le secteur médias. Son groupe contrôle notamment Louis et Morel, Berger et Jacquet, Cousin EURL et Maillard SCA. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 16
+  },
+  {
+    "id": 446,
+    "name": "Scholastique Colin",
+    "wealthCategory": "Industrie",
+    "wealth": 173.87,
+    "birthDate": "1973-07-21",
+    "companies": [
+      {
+        "name": "Paul SCS",
+        "revenue": 16843000000,
+        "sharePercentage": 50.4,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Fabre et Da silva",
+        "revenue": 6957000000,
+        "sharePercentage": 55.8,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Scholastique Colin a bâti sa fortune principalement dans le secteur industrie. Son groupe contrôle notamment Paul SCS et Fabre et Da silva. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 8
+  },
+  {
+    "id": 974,
+    "name": "Mlle Lucienne Guyot",
+    "wealthCategory": "Industrie",
+    "wealth": 5.96,
+    "birthDate": "1966-08-17",
+    "companies": [
+      {
+        "name": "Muller et Garcia",
+        "revenue": 6994000000,
+        "sharePercentage": 47.1,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Lefevre et Le gall",
+        "revenue": 12015000000,
+        "sharePercentage": 66.1,
+        "sourceLink": "#"
+      },
+      {
+        "name": "Bernard et Paul",
+        "revenue": 18133000000,
+        "sharePercentage": 55.4,
+        "sourceLink": "#"
+      }
+    ],
+    "biography": "Mlle Lucienne Guyot a bâti sa fortune principalement dans le secteur industrie. Son groupe contrôle notamment Muller et Garcia, Lefevre et Le gall et Bernard et Paul. Texte provisoire : la biographie (parcours, origine de la fortune, prises de position publiques) sera rédigée à partir de sources vérifiées.",
+    "rank": 48
   }
 ]
