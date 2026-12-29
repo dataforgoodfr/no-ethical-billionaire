@@ -10,7 +10,12 @@ interface ButtonLinkProps {
   fullWidth?: boolean
 }
 
-export function ButtonLink({ to, children, variant = 'primary', fullWidth = false }: ButtonLinkProps) {
+export function ButtonLink({
+  to,
+  children,
+  variant = 'primary',
+  fullWidth = false,
+}: ButtonLinkProps) {
   return (
     <Link to={to} className={getButtonClasses(variant, { fullWidth })}>
       {children}

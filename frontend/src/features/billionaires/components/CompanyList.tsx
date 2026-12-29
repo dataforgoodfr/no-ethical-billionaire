@@ -34,8 +34,8 @@ export function CompanyList({ companies }: CompanyListProps) {
             <span className="block">{formatEurosCompact(revenue)}</span> de chiffre d’affaires
           </p>
           <p className="text-muted">
-            <span className="block">{percentFormatter.format(sharePercentage / 100)}</span> des parts
-            sociales
+            <span className="block">{percentFormatter.format(sharePercentage / 100)}</span> des
+            parts sociales
           </p>
           <a
             href={sourceLink}

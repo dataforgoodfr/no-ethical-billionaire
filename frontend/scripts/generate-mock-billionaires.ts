@@ -73,9 +73,10 @@ const drafts = faker.helpers
 // Rank 1 = richest. The output keeps the generation order: the app sorts by rank.
 const byWealth = drafts.toSorted((a, b) => b.wealth - a.wealth)
 
-const billionaires = drafts.map(
-  (draft): Billionaire => ({ ...draft, rank: byWealth.indexOf(draft) + 1 }),
-)
+const billionaires = drafts.map((draft): Billionaire => ({
+  ...draft,
+  rank: byWealth.indexOf(draft) + 1,
+}))
 
 writeFileSync(OUTPUT, JSON.stringify(billionaires, null, 2) + '\n')
 console.log(`${String(COUNT)} billionaires written to ${fileURLToPath(OUTPUT)}`)
