@@ -3,7 +3,7 @@ import { PageHeading } from '../components/PageHeading'
 
 export function HomePage() {
   return (
-    <div className="flex flex-col items-start gap-6 pb-8 md:pb-16">
+    <div className="flex flex-col items-center gap-6 pb-8 md:pb-16">
       <PageHeading visuallyHidden>Accueil</PageHeading>
       <p className="text-lg text-gray-700">
         Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
