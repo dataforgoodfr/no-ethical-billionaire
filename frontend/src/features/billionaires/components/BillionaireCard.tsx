@@ -1,5 +1,5 @@
-import { formatWealth } from '../../../utils/formatWealth'
-import { PLACEHOLDER_PORTRAIT } from '../../../utils/placeholderPortrait'
+import { formatWealth } from '@/utils/formatWealth'
+import { PLACEHOLDER_PORTRAIT } from '@/utils/placeholderPortrait'
 import type { Billionaire } from '../types'
 
 interface BillionaireCardProps {
