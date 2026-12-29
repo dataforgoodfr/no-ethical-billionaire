@@ -1,5 +1,5 @@
 import { Fragment } from 'react'
-import { PageHeading } from '../components/PageHeading'
+import { PageHeading } from '@/components/PageHeading'
 
 interface ActionSection {
   id: string

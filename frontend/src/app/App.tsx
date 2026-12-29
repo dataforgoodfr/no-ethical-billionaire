@@ -1,12 +1,12 @@
 import { lazy } from 'react'
 import { BrowserRouter, Route, Routes } from 'react-router'
-import { HomePage } from '../pages/HomePage'
-import { RootLayout } from './RootLayout'
+import { RootLayout } from '@/app/RootLayout'
+import { HomePage } from '@/pages/HomePage'
 
-const ActionsPage = lazy(() => import('../pages/ActionsPage'))
-const BillionairesPage = lazy(() => import('../pages/BillionairesPage'))
-const BillionaireDetailPage = lazy(() => import('../pages/BillionaireDetailPage'))
-const NotFoundPage = lazy(() => import('../pages/NotFoundPage'))
+const ActionsPage = lazy(() => import('@/pages/ActionsPage'))
+const BillionairesPage = lazy(() => import('@/pages/BillionairesPage'))
+const BillionaireDetailPage = lazy(() => import('@/pages/BillionaireDetailPage'))
+const NotFoundPage = lazy(() => import('@/pages/NotFoundPage'))
 
 export function App() {
   return (

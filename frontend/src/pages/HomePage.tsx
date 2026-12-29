@@ -1,5 +1,5 @@
-import { ButtonLink } from '../components/ButtonLink'
-import { PageHeading } from '../components/PageHeading'
+import { ButtonLink } from '@/components/ButtonLink'
+import { PageHeading } from '@/components/PageHeading'
 
 export function HomePage() {
   return (

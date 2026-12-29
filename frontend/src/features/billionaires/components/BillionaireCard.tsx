@@ -1,7 +1,7 @@
 import { Link } from 'react-router'
-import { ChevronRightIcon } from '../../../components/icons/ChevronRightIcon'
-import { formatWealth } from '../../../utils/formatWealth'
-import { PLACEHOLDER_PORTRAIT } from '../../../utils/placeholderPortrait'
+import { ChevronRightIcon } from '@/components/icons/ChevronRightIcon'
+import { formatWealth } from '@/utils/formatWealth'
+import { PLACEHOLDER_PORTRAIT } from '@/utils/placeholderPortrait'
 import type { Billionaire } from '../types'
 
 interface BillionaireCardProps {
