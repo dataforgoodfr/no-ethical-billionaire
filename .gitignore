@@ -140,6 +140,9 @@ venv.bak/
 # VS Code
 .vscode
 
+# JetBrains
+.idea
+
 # Rope project settings
 .ropeproject
 

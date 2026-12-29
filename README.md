@@ -2,6 +2,25 @@
 
 Un projet mono repo contenant un sous projet backend, un sous projet fontend et un sous projet devops.
 
+# Quick start
+
+## Installation
+
+- npm
+- [uv](https://docs.astral.sh/uv/)
+- (optionnel : Docker)
+
+# Run
+
+Pour lancer le front et le backend ensemble, et les tester:
+
+- En local : `make run-local`
+- Ou, avec les images Docker: `make run-docker`
+
+Et ensuite, pour accéder :
+- au front : http://127.0.0.1:8080/
+- au back : http://127.0.0.1:8000/health
+
 # Contribuer
 
 ## Récupérer le projet
@@ -11,6 +30,21 @@ Un projet mono repo contenant un sous projet backend, un sous projet fontend et 
 
 - Récupérez le code source: [Cloner le dépôt Github](#clone-github)
   https://github.com/dataforgoodfr/no-ethical-billionaire
+
+## Workflow de déploiement
+
+Merger un changement sur `main` va:
+- déployer le code dans l'environnement de staging
+- ouvrir une PR de release (exemple https://github.com/dataforgoodfr/no-ethical-billionaire/pull/64)
+
+Merger la PR de release va:
+- déployer le code dans l'environnement de production
+
+/!\ Attention à bien préfixer les PRs avec des préfixes [conventional commit](https://www.conventionalcommits.org/en/v1.0.0/#summary):
+- `feat!:` va créer une version majeure
+- `feat:` une version mineure
+- `fix:`, `chore:`, etc.: une version patch
+
 
 ## Développer côté backend
 

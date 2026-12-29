@@ -5,10 +5,7 @@ import { Header } from '../components/Header'
 export function RootLayout() {
   return (
     <>
-      <a
-        href="#contenu"
-        className="sr-only focus:not-sr-only focus:inline-block focus:p-3"
-      >
+      <a href="#contenu" className="sr-only focus:not-sr-only focus:inline-block focus:p-3">
         Aller au contenu
       </a>
       <Header />
